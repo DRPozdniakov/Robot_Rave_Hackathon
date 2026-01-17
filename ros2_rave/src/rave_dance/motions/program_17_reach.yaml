@@ -1,0 +1,94 @@
+# Tecktonik Reach - Reaching extension moves
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "reach"
+id: 17
+duration: 7.0
+description: "Reaching extension movements"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start tucked
+  - time: 0.0
+    positions: [0.0, 1.8, -1.8, 0.0, 0.0, 0.0]
+
+  # Reach up
+  - time: 0.55
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  # Hold
+  - time: 0.85
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  # Retract
+  - time: 1.1
+    positions: [0.0, 1.5, -1.4, 0.0, 0.0, 0.0]
+
+  # Reach right
+  - time: 1.65
+    positions: [1.2, 0.7, -0.4, 0.5, 0.3, 0.8]
+
+  # Hold
+  - time: 1.95
+    positions: [1.2, 0.7, -0.4, 0.5, 0.3, 0.8]
+
+  # Retract
+  - time: 2.2
+    positions: [0.0, 1.5, -1.4, 0.0, 0.0, 0.0]
+
+  # Reach left
+  - time: 2.75
+    positions: [-1.2, 0.7, -0.4, -0.5, -0.3, -0.8]
+
+  # Hold
+  - time: 3.05
+    positions: [-1.2, 0.7, -0.4, -0.5, -0.3, -0.8]
+
+  # Retract
+  - time: 3.3
+    positions: [0.0, 1.5, -1.4, 0.0, 0.0, 0.0]
+
+  # Quick reaches
+  - time: 3.55
+    positions: [0.0, 0.6, -0.3, 0.0, 0.2, 0.0]
+
+  - time: 3.8
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 4.05
+    positions: [0.8, 0.7, -0.4, 0.4, 0.2, 0.6]
+
+  - time: 4.3
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 4.55
+    positions: [-0.8, 0.7, -0.4, -0.4, -0.2, -0.6]
+
+  - time: 4.8
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  # Diagonal reaches
+  - time: 5.1
+    positions: [0.6, 0.6, -0.3, 0.3, 0.2, 0.5]
+
+  - time: 5.35
+    positions: [-0.6, 1.5, -1.3, -0.3, -0.1, -0.5]
+
+  - time: 5.6
+    positions: [-0.6, 0.6, -0.3, -0.3, -0.2, -0.5]
+
+  - time: 5.85
+    positions: [0.6, 1.5, -1.3, 0.3, 0.1, 0.5]
+
+  # Final reach up
+  - time: 6.15
+    positions: [0.0, 0.4, -0.15, 0.0, 0.4, 0.0]
+
+  # Hold
+  - time: 6.5
+    positions: [0.0, 0.4, -0.15, 0.0, 0.4, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

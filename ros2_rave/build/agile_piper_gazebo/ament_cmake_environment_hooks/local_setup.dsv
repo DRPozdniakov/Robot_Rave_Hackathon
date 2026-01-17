@@ -1,0 +1,2 @@
+source;share/agile_piper_gazebo/environment/ament_prefix_path.sh
+source;share/agile_piper_gazebo/environment/path.sh

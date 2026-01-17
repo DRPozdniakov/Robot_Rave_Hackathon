@@ -1,0 +1,7 @@
+[console_scripts]
+dance_api_server = rave_dance.dance_api_server:main
+dance_cli = rave_dance.dance_cli:main
+dance_selector_node = rave_dance.dance_selector_node:main
+motion_executor = rave_dance.motion_executor:main
+motion_executor_real = rave_dance.motion_executor_real:main
+ws_bridge = rave_dance.ws_bridge:main

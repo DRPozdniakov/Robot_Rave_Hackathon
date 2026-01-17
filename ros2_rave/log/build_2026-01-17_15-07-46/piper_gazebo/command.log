@@ -1,0 +1,4 @@
+Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo
+Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo

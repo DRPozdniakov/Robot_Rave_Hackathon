@@ -1,0 +1,21 @@
+[1.194s] Invoking command in '/home/latoff/ros2_rave/build/rave_dance': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/rave_dance/build --no-deps symlink_data
+[1.619s] running develop
+[1.928s] running egg_info
+[1.953s] writing rave_dance.egg-info/PKG-INFO
+[1.955s] writing dependency_links to rave_dance.egg-info/dependency_links.txt
+[1.955s] writing entry points to rave_dance.egg-info/entry_points.txt
+[1.956s] writing requirements to rave_dance.egg-info/requires.txt
+[1.956s] writing top-level names to rave_dance.egg-info/top_level.txt
+[2.017s] reading manifest file 'rave_dance.egg-info/SOURCES.txt'
+[2.019s] writing manifest file 'rave_dance.egg-info/SOURCES.txt'
+[2.044s] running build_ext
+[2.044s] Creating /home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages/rave-dance.egg-link (link to .)
+[2.045s] Installing dance_api_server script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[2.045s] Installing dance_cli script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[2.045s] Installing dance_selector_node script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[2.045s] Installing motion_executor script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[2.046s] Installing ws_bridge script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[2.046s] 
+[2.046s] Installed /home/latoff/ros2_rave/build/rave_dance
+[2.046s] running symlink_data
+[2.099s] Invoked command in '/home/latoff/ros2_rave/build/rave_dance' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/rave_dance/build --no-deps symlink_data

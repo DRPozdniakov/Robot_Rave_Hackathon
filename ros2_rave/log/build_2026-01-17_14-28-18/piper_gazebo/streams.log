@@ -1,0 +1,62 @@
+[0.436s] Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_gazebo
+[0.529s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.530s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.530s]   CMake.
+[0.530s] 
+[0.530s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.530s]   to tell CMake that the project requires at least <min> but has been updated
+[0.530s]   to work with policies introduced by <max> or earlier.
+[0.530s] 
+[0.530s] 
+[0.714s] -- The C compiler identification is GNU 11.4.0
+[2.111s] -- The CXX compiler identification is GNU 11.4.0
+[3.150s] -- Detecting C compiler ABI info
+[3.447s] -- Detecting C compiler ABI info - done
+[3.447s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.447s] -- Detecting C compile features
+[3.447s] -- Detecting C compile features - done
+[3.448s] -- Detecting CXX compiler ABI info
+[3.719s] -- Detecting CXX compiler ABI info - done
+[3.736s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.736s] -- Detecting CXX compile features
+[3.737s] -- Detecting CXX compile features - done
+[3.746s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.859s] -- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+[3.962s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.972s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.087s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.089s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.091s] -- Added test 'lint_cmake' to check CMake code style
+[4.092s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.094s] -- Added test 'xmllint' to check XML markup files
+[4.097s] -- Configuring done (3.6s)
+[4.102s] -- Generating done (0.0s)
+[4.103s] -- Build files have been written to: /home/latoff/ros2_rave/build/piper_gazebo
+[4.109s] Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_gazebo
+[4.110s] Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+[4.198s] Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+[4.199s] Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo
+[4.269s] -- Install configuration: ""
+[4.269s] -- Execute custom install script
+[4.270s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/launch/piper_no_gripper/piper_no_gripper_gazebo.launch.py
+[4.275s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/launch/piper_with_gripper/piper_gazebo.launch.py
+[4.278s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/config/ros2_controllers.yaml
+[4.281s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/config/ros2_no_gripper_controllers.yaml
+[4.284s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/scripts/joint8_ctrl.py
+[4.287s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/lib/piper_gazebo/joint8_ctrl.py
+[4.291s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/ament_index/resource_index/package_run_dependencies/piper_gazebo
+[4.294s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/ament_index/resource_index/parent_prefix_path/piper_gazebo
+[4.297s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/ament_prefix_path.sh
+[4.301s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/ament_prefix_path.dsv
+[4.305s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/path.sh
+[4.307s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/path.dsv
+[4.310s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.bash
+[4.313s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.sh
+[4.316s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.zsh
+[4.319s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.dsv
+[4.322s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.dsv
+[4.326s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/ament_index/resource_index/packages/piper_gazebo
+[4.330s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/cmake/piper_gazeboConfig.cmake
+[4.335s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/cmake/piper_gazeboConfig-version.cmake
+[4.339s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.xml
+[4.343s] Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo

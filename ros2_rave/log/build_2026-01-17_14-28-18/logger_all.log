@@ -1,0 +1,938 @@
+[0.364s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--cmake-args', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5']
+[0.364s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d583c767730>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d583c899240>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d583c899240>>)
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.402s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/latoff/ros2_rave'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extensions ['ignore', 'ignore_ament_install']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'ignore'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'ignore_ament_install'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extensions ['colcon_pkg']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'colcon_pkg'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extensions ['colcon_meta']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'colcon_meta'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extensions ['ros']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'ros'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extensions ['cmake', 'python']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'cmake'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'python'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extensions ['python_setup_py']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(import) by extension 'python_setup_py'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extension 'ignore'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extension 'ignore_ament_install'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extensions ['colcon_pkg']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extension 'colcon_pkg'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extensions ['colcon_meta']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extension 'colcon_meta'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extensions ['ros']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_bringup) by extension 'ros'
+[0.419s] DEBUG:colcon.colcon_core.package_identification:Package 'src/agile_piper_bringup' with type 'ros.ament_cmake' and name 'agile_piper_bringup'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extensions ['ignore', 'ignore_ament_install']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extension 'ignore'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extension 'ignore_ament_install'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extensions ['colcon_pkg']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extension 'colcon_pkg'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extensions ['colcon_meta']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extension 'colcon_meta'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extensions ['ros']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_description) by extension 'ros'
+[0.420s] DEBUG:colcon.colcon_core.package_identification:Package 'src/agile_piper_description' with type 'ros.ament_cmake' and name 'agile_piper_description'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extension 'ignore'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extension 'ignore_ament_install'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extensions ['colcon_pkg']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extension 'colcon_pkg'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extensions ['colcon_meta']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extension 'colcon_meta'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extensions ['ros']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/agile_piper_gazebo) by extension 'ros'
+[0.421s] DEBUG:colcon.colcon_core.package_identification:Package 'src/agile_piper_gazebo' with type 'ros.ament_cmake' and name 'agile_piper_gazebo'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'ignore_ament_install'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extensions ['colcon_pkg']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'colcon_pkg'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extensions ['colcon_meta']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'colcon_meta'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extensions ['ros']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'ros'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extensions ['cmake', 'python']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'cmake'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'python'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extensions ['python_setup_py']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros) by extension 'python_setup_py'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extensions ['ignore', 'ignore_ament_install']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'ignore_ament_install'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extensions ['colcon_pkg']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'colcon_pkg'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extensions ['colcon_meta']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'colcon_meta'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extensions ['ros']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'ros'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extensions ['cmake', 'python']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'cmake'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'python'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extensions ['python_setup_py']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts) by extension 'python_setup_py'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'ignore_ament_install'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extensions ['colcon_pkg']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'colcon_pkg'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extensions ['colcon_meta']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'colcon_meta'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extensions ['ros']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'ros'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extensions ['cmake', 'python']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'cmake'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'python'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extensions ['python_setup_py']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/asserts/pictures) by extension 'python_setup_py'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'ignore_ament_install'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extensions ['colcon_pkg']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'colcon_pkg'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extensions ['colcon_meta']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'colcon_meta'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extensions ['ros']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'ros'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extensions ['cmake', 'python']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'cmake'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'python'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extensions ['python_setup_py']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src) by extension 'python_setup_py'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extensions ['ignore', 'ignore_ament_install']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extension 'ignore'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extension 'ignore_ament_install'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extensions ['colcon_pkg']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper) by extension 'ros'
+[0.424s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper' with type 'ros.ament_python' and name 'piper'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extension 'ignore_ament_install'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extensions ['colcon_pkg']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extension 'colcon_pkg'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extensions ['colcon_meta']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extension 'colcon_meta'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extensions ['ros']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_description) by extension 'ros'
+[0.425s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_description' with type 'ros.ament_cmake' and name 'piper_description'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extension 'ignore_ament_install'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extensions ['colcon_pkg']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extension 'colcon_pkg'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extensions ['colcon_meta']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extension 'colcon_meta'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extensions ['ros']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_humble) by extension 'ros'
+[0.426s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_humble' with type 'ros.ament_cmake' and name 'piper_humble'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'ignore'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'ignore_ament_install'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extensions ['colcon_pkg']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'colcon_pkg'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extensions ['colcon_meta']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'colcon_meta'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extensions ['ros']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'ros'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extensions ['cmake', 'python']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'cmake'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'python'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extensions ['python_setup_py']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit) by extension 'python_setup_py'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extension 'ignore'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extension 'ignore_ament_install'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extensions ['colcon_pkg']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extension 'colcon_pkg'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extensions ['colcon_meta']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extension 'colcon_meta'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extensions ['ros']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_no_gripper_moveit) by extension 'ros'
+[0.428s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_moveit/piper_no_gripper_moveit' with type 'ros.ament_cmake' and name 'piper_no_gripper_moveit'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extension 'ignore'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extension 'ignore_ament_install'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extensions ['colcon_pkg']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extension 'colcon_pkg'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extensions ['colcon_meta']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extension 'colcon_meta'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extensions ['ros']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_moveit/piper_with_gripper_moveit) by extension 'ros'
+[0.429s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_moveit/piper_with_gripper_moveit' with type 'ros.ament_cmake' and name 'piper_with_gripper_moveit'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extension 'ignore'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extension 'ignore_ament_install'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extensions ['colcon_pkg']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extension 'colcon_pkg'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extensions ['colcon_meta']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extension 'colcon_meta'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extensions ['ros']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_msgs) by extension 'ros'
+[0.430s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_msgs' with type 'ros.ament_cmake' and name 'piper_msgs'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'ignore'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'ignore_ament_install'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extensions ['colcon_pkg']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'colcon_pkg'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extensions ['colcon_meta']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'colcon_meta'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extensions ['ros']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'ros'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extensions ['cmake', 'python']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'cmake'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'python'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extensions ['python_setup_py']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim) by extension 'python_setup_py'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extension 'ignore'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extension 'ignore_ament_install'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extensions ['colcon_pkg']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extension 'colcon_pkg'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extensions ['colcon_meta']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extension 'colcon_meta'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extensions ['ros']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_gazebo) by extension 'ros'
+[0.431s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_sim/piper_gazebo' with type 'ros.ament_cmake' and name 'piper_gazebo'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extensions ['ignore', 'ignore_ament_install']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extension 'ignore'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extension 'ignore_ament_install'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extensions ['colcon_pkg']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extension 'colcon_pkg'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extensions ['colcon_meta']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extension 'colcon_meta'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extensions ['ros']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/piper_ros/src/piper_sim/piper_mujoco) by extension 'ros'
+[0.432s] DEBUG:colcon.colcon_core.package_identification:Package 'src/piper_ros/src/piper_sim/piper_mujoco' with type 'ros.ament_cmake' and name 'piper_mujoco'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extensions ['ignore', 'ignore_ament_install']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extension 'ignore'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extension 'ignore_ament_install'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extensions ['colcon_pkg']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extension 'colcon_pkg'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extensions ['colcon_meta']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extension 'colcon_meta'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extensions ['ros']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/rave_dance) by extension 'ros'
+[0.433s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rave_dance' with type 'ros.ament_python' and name 'rave_dance'
+[0.433s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.433s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.433s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.433s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.433s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.470s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 299 installed packages in /opt/ros/humble
+[0.471s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'cmake_target' from command line to 'None'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.504s] DEBUG:colcon.colcon_core.verb:Building package 'agile_piper_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/agile_piper_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/agile_piper_description', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/agile_piper_description', 'symlink_install': True, 'test_result_base': None}
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'cmake_target' from command line to 'None'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'cmake_clean_cache' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'cmake_clean_first' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'cmake_force_configure' from command line to 'False'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'ament_cmake_args' from command line to 'None'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'catkin_cmake_args' from command line to 'None'
+[0.504s] Level 5:colcon.colcon_core.verb:set package 'piper' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.504s] DEBUG:colcon.colcon_core.verb:Building package 'piper' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper', 'symlink_install': True, 'test_result_base': None}
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'cmake_target' from command line to 'None'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.505s] DEBUG:colcon.colcon_core.verb:Building package 'piper_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_description', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_description', 'symlink_install': True, 'test_result_base': None}
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.505s] Level 5:colcon.colcon_core.verb:set package 'piper_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.505s] DEBUG:colcon.colcon_core.verb:Building package 'piper_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_gazebo', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'cmake_target' from command line to 'None'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'cmake_clean_cache' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'cmake_clean_first' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'cmake_force_configure' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'ament_cmake_args' from command line to 'None'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'catkin_cmake_args' from command line to 'None'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_humble' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.506s] DEBUG:colcon.colcon_core.verb:Building package 'piper_humble' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_humble', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_humble', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_humble', 'symlink_install': True, 'test_result_base': None}
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'cmake_target' from command line to 'None'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.506s] Level 5:colcon.colcon_core.verb:set package 'piper_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.506s] DEBUG:colcon.colcon_core.verb:Building package 'piper_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_msgs', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'cmake_target' from command line to 'None'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'cmake_clean_cache' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'cmake_clean_first' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'cmake_force_configure' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'ament_cmake_args' from command line to 'None'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'catkin_cmake_args' from command line to 'None'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'piper_mujoco' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.507s] DEBUG:colcon.colcon_core.verb:Building package 'piper_mujoco' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_mujoco', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_mujoco', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_mujoco', 'symlink_install': True, 'test_result_base': None}
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'cmake_target' from command line to 'None'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'cmake_clean_cache' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'cmake_clean_first' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'cmake_force_configure' from command line to 'False'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'ament_cmake_args' from command line to 'None'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'catkin_cmake_args' from command line to 'None'
+[0.507s] Level 5:colcon.colcon_core.verb:set package 'rave_dance' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.507s] DEBUG:colcon.colcon_core.verb:Building package 'rave_dance' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/rave_dance', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/rave_dance', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/rave_dance', 'symlink_install': True, 'test_result_base': None}
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.508s] DEBUG:colcon.colcon_core.verb:Building package 'agile_piper_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/agile_piper_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/agile_piper_gazebo', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/agile_piper_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'cmake_target' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'piper_no_gripper_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.508s] DEBUG:colcon.colcon_core.verb:Building package 'piper_no_gripper_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_no_gripper_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_no_gripper_moveit', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit', 'symlink_install': True, 'test_result_base': None}
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'cmake_target' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'piper_with_gripper_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.509s] DEBUG:colcon.colcon_core.verb:Building package 'piper_with_gripper_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/piper_with_gripper_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/piper_with_gripper_moveit', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_with_gripper_moveit', 'symlink_install': True, 'test_result_base': None}
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'cmake_args' from command line to '['-DCMAKE_POLICY_VERSION_MINIMUM=3.5']'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'cmake_target' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'agile_piper_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.509s] DEBUG:colcon.colcon_core.verb:Building package 'agile_piper_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/latoff/ros2_rave/build/agile_piper_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/latoff/ros2_rave/install/agile_piper_bringup', 'merge_install': False, 'path': '/home/latoff/ros2_rave/src/agile_piper_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.509s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.511s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.511s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/agile_piper_description' with build type 'ament_cmake'
+[0.511s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/agile_piper_description'
+[0.517s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.517s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.517s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.520s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_description' with build type 'ament_cmake'
+[0.520s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_description'
+[0.520s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.520s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.523s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/latoff/ros2_rave/src/rave_dance' with build type 'ament_python'
+[0.524s] Level 1:colcon.colcon_core.shell:create_environment_hook('rave_dance', 'ament_prefix_path')
+[0.524s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/hook/ament_prefix_path.ps1'
+[0.525s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/hook/ament_prefix_path.dsv'
+[0.526s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/hook/ament_prefix_path.sh'
+[0.527s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.527s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.529s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper' with build type 'ament_python'
+[0.529s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper', 'ament_prefix_path')
+[0.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper/share/piper/hook/ament_prefix_path.ps1'
+[0.531s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper/share/piper/hook/ament_prefix_path.dsv'
+[0.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper/share/piper/hook/ament_prefix_path.sh'
+[0.531s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.531s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.533s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo' with build type 'ament_cmake'
+[0.534s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo'
+[0.534s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.534s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.536s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_humble' with build type 'ament_cmake'
+[0.536s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_humble'
+[0.536s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.536s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.540s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_msgs' with build type 'ament_cmake'
+[0.540s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_msgs'
+[0.540s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.540s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.543s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_mujoco' with build type 'ament_cmake'
+[0.543s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_mujoco'
+[0.543s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.544s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.551s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_description
+[0.554s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_description
+[0.766s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/latoff/ros2_rave/src/rave_dance'
+[0.766s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.766s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.963s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/latoff/ros2_rave/src/piper_ros/src/piper'
+[0.963s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.963s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.970s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_gazebo
+[0.974s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_humble': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_humble -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_humble
+[0.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_msgs -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_msgs
+[0.983s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_mujoco': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_mujoco -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_mujoco
+[1.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/piper/build --no-deps symlink_data
+[1.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/rave_dance': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/rave_dance/build --no-deps symlink_data
+[2.473s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper', 'pythonpath_develop')
+[2.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/build/piper/share/piper/hook/pythonpath_develop.ps1'
+[2.474s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/piper/build --no-deps symlink_data
+[2.476s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/build/piper/share/piper/hook/pythonpath_develop.dsv'
+[2.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/build/piper/share/piper/hook/pythonpath_develop.sh'
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper' for CMake module files
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper' for CMake config files
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper/lib'
+[2.484s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper/bin'
+[2.484s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper/lib/pkgconfig/piper.pc'
+[2.484s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper/lib/python3.10/site-packages'
+[2.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper', 'pythonpath')
+[2.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper/share/piper/hook/pythonpath.ps1'
+[2.484s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper/share/piper/hook/pythonpath.dsv'
+[2.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper/share/piper/hook/pythonpath.sh'
+[2.485s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper/bin'
+[2.485s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper)
+[2.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper/share/piper/package.ps1'
+[2.487s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper/share/piper/package.dsv'
+[2.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper/share/piper/package.sh'
+[2.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper/share/piper/package.bash'
+[2.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper/share/piper/package.zsh'
+[2.492s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper/share/colcon-core/packages/piper)
+[2.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('rave_dance', 'pythonpath_develop')
+[2.494s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/build/rave_dance/share/rave_dance/hook/pythonpath_develop.ps1'
+[2.495s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/rave_dance' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/rave_dance/build --no-deps symlink_data
+[2.495s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/build/rave_dance/share/rave_dance/hook/pythonpath_develop.dsv'
+[2.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/build/rave_dance/share/rave_dance/hook/pythonpath_develop.sh'
+[2.496s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance' for CMake module files
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance' for CMake config files
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance/lib'
+[2.498s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance/bin'
+[2.498s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance/lib/pkgconfig/rave_dance.pc'
+[2.498s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages'
+[2.498s] Level 1:colcon.colcon_core.shell:create_environment_hook('rave_dance', 'pythonpath')
+[2.498s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/hook/pythonpath.ps1'
+[2.498s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/hook/pythonpath.dsv'
+[2.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/hook/pythonpath.sh'
+[2.499s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/rave_dance/bin'
+[2.499s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rave_dance)
+[2.500s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/package.ps1'
+[2.500s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/package.dsv'
+[2.500s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/package.sh'
+[2.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/package.bash'
+[2.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/rave_dance/share/rave_dance/package.zsh'
+[2.501s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/rave_dance/share/colcon-core/packages/rave_dance)
+[3.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_humble' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_humble -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_humble
+[3.811s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_humble': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_humble -- -j16 -l16
+[3.897s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_humble' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_humble -- -j16 -l16
+[3.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_humble': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_humble
+[4.103s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_humble)
+[4.103s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble' for CMake module files
+[4.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_humble' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_humble
+[4.104s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble' for CMake config files
+[4.104s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_humble', 'cmake_prefix_path')
+[4.104s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/hook/cmake_prefix_path.ps1'
+[4.105s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/hook/cmake_prefix_path.dsv'
+[4.105s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/hook/cmake_prefix_path.sh'
+[4.106s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/bin'
+[4.106s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/lib/pkgconfig/piper_humble.pc'
+[4.106s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/lib/python3.10/site-packages'
+[4.107s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/bin'
+[4.107s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.ps1'
+[4.107s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.dsv'
+[4.108s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.sh'
+[4.108s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.bash'
+[4.108s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.zsh'
+[4.109s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_humble/share/colcon-core/packages/piper_humble)
+[4.110s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_humble)
+[4.110s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble' for CMake module files
+[4.110s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble' for CMake config files
+[4.110s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_humble', 'cmake_prefix_path')
+[4.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/hook/cmake_prefix_path.ps1'
+[4.111s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/hook/cmake_prefix_path.dsv'
+[4.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/hook/cmake_prefix_path.sh'
+[4.112s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/bin'
+[4.112s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/lib/pkgconfig/piper_humble.pc'
+[4.112s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/lib/python3.10/site-packages'
+[4.112s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_humble/bin'
+[4.112s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.ps1'
+[4.113s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.dsv'
+[4.113s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.sh'
+[4.113s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.bash'
+[4.114s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.zsh'
+[4.114s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_humble/share/colcon-core/packages/piper_humble)
+[4.123s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_description
+[4.124s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_description -- -j16 -l16
+[4.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_description
+[4.195s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_description -- -j16 -l16
+[4.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_description -- -j16 -l16
+[4.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_description
+[4.280s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_description -- -j16 -l16
+[4.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_description
+[4.450s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_description)
+[4.450s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description' for CMake module files
+[4.451s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_description
+[4.451s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description' for CMake config files
+[4.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_description', 'cmake_prefix_path')
+[4.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_description/share/piper_description/hook/cmake_prefix_path.ps1'
+[4.452s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_description/share/piper_description/hook/cmake_prefix_path.dsv'
+[4.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_description/share/piper_description/hook/cmake_prefix_path.sh'
+[4.453s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/bin'
+[4.453s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/lib/pkgconfig/piper_description.pc'
+[4.453s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/lib/python3.10/site-packages'
+[4.453s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/bin'
+[4.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.ps1'
+[4.454s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.dsv'
+[4.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.sh'
+[4.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.bash'
+[4.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.zsh'
+[4.455s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_description/share/colcon-core/packages/piper_description)
+[4.456s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_description)
+[4.456s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description' for CMake module files
+[4.458s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description' for CMake config files
+[4.458s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_description', 'cmake_prefix_path')
+[4.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_description/share/piper_description/hook/cmake_prefix_path.ps1'
+[4.459s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_description/share/piper_description/hook/cmake_prefix_path.dsv'
+[4.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_description/share/piper_description/hook/cmake_prefix_path.sh'
+[4.460s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/bin'
+[4.461s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/lib/pkgconfig/piper_description.pc'
+[4.461s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/lib/python3.10/site-packages'
+[4.461s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_description/bin'
+[4.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.ps1'
+[4.462s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.dsv'
+[4.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.sh'
+[4.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.bash'
+[4.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_description/share/piper_description/package.zsh'
+[4.464s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_description/share/colcon-core/packages/piper_description)
+[4.464s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit' with build type 'ament_cmake'
+[4.464s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit'
+[4.465s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.465s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.469s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_with_gripper_moveit' with build type 'ament_cmake'
+[4.469s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_with_gripper_moveit'
+[4.469s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.470s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.478s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agile_piper_description)
+[4.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_description
+[4.479s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description' for CMake module files
+[4.479s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description' for CMake config files
+[4.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('agile_piper_description', 'cmake_prefix_path')
+[4.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/hook/cmake_prefix_path.ps1'
+[4.480s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/hook/cmake_prefix_path.dsv'
+[4.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/hook/cmake_prefix_path.sh'
+[4.481s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/bin'
+[4.481s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/lib/pkgconfig/agile_piper_description.pc'
+[4.482s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/lib/python3.10/site-packages'
+[4.482s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/bin'
+[4.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.ps1'
+[4.483s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.dsv'
+[4.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.sh'
+[4.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.bash'
+[4.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.zsh'
+[4.484s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/agile_piper_description/share/colcon-core/packages/agile_piper_description)
+[4.485s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agile_piper_description)
+[4.485s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description' for CMake module files
+[4.486s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description' for CMake config files
+[4.486s] Level 1:colcon.colcon_core.shell:create_environment_hook('agile_piper_description', 'cmake_prefix_path')
+[4.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/hook/cmake_prefix_path.ps1'
+[4.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/hook/cmake_prefix_path.dsv'
+[4.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/hook/cmake_prefix_path.sh'
+[4.487s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/bin'
+[4.487s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/lib/pkgconfig/agile_piper_description.pc'
+[4.487s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/lib/python3.10/site-packages'
+[4.488s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_description/bin'
+[4.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.ps1'
+[4.488s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.dsv'
+[4.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.sh'
+[4.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.bash'
+[4.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.zsh'
+[4.490s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/agile_piper_description/share/colcon-core/packages/agile_piper_description)
+[4.490s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/agile_piper_gazebo' with build type 'ament_cmake'
+[4.490s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/agile_piper_gazebo'
+[4.491s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.491s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_no_gripper_moveit
+[4.568s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_with_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_with_gripper_moveit -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_with_gripper_moveit
+[4.599s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_gazebo': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_gazebo -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_gazebo
+[4.642s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_gazebo -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_gazebo
+[4.644s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+[4.731s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+[4.732s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo
+[4.876s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_gazebo)
+[4.876s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo' for CMake module files
+[4.877s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo
+[4.877s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo' for CMake config files
+[4.878s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_gazebo', 'cmake_prefix_path')
+[4.878s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/hook/cmake_prefix_path.ps1'
+[4.879s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/hook/cmake_prefix_path.dsv'
+[4.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/hook/cmake_prefix_path.sh'
+[4.879s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/lib'
+[4.879s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/bin'
+[4.879s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/lib/pkgconfig/piper_gazebo.pc'
+[4.880s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/lib/python3.10/site-packages'
+[4.880s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/bin'
+[4.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.ps1'
+[4.881s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.dsv'
+[4.881s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.sh'
+[4.881s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.bash'
+[4.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.zsh'
+[4.882s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_gazebo/share/colcon-core/packages/piper_gazebo)
+[4.883s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_gazebo)
+[4.883s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo' for CMake module files
+[4.883s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo' for CMake config files
+[4.884s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_gazebo', 'cmake_prefix_path')
+[4.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/hook/cmake_prefix_path.ps1'
+[4.884s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/hook/cmake_prefix_path.dsv'
+[4.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/hook/cmake_prefix_path.sh'
+[4.885s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/lib'
+[4.885s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/bin'
+[4.885s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/lib/pkgconfig/piper_gazebo.pc'
+[4.885s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/lib/python3.10/site-packages'
+[4.886s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_gazebo/bin'
+[4.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.ps1'
+[4.886s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.dsv'
+[4.887s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.sh'
+[4.887s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.bash'
+[4.888s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.zsh'
+[4.888s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_gazebo/share/colcon-core/packages/piper_gazebo)
+[5.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_mujoco' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_sim/piper_mujoco -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_mujoco
+[5.252s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_mujoco': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_mujoco -- -j16 -l16
+[5.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_mujoco' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_mujoco -- -j16 -l16
+[5.334s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_mujoco': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_mujoco
+[5.452s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_mujoco)
+[5.452s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco' for CMake module files
+[5.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_mujoco' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_mujoco
+[5.453s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco' for CMake config files
+[5.453s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_mujoco', 'cmake_prefix_path')
+[5.453s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/hook/cmake_prefix_path.ps1'
+[5.454s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/hook/cmake_prefix_path.dsv'
+[5.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/hook/cmake_prefix_path.sh'
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/lib'
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/bin'
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/lib/pkgconfig/piper_mujoco.pc'
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/lib/python3.10/site-packages'
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/bin'
+[5.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.ps1'
+[5.456s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.dsv'
+[5.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.sh'
+[5.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.bash'
+[5.457s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.zsh'
+[5.457s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_mujoco/share/colcon-core/packages/piper_mujoco)
+[5.458s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_mujoco)
+[5.458s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco' for CMake module files
+[5.458s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco' for CMake config files
+[5.459s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_mujoco', 'cmake_prefix_path')
+[5.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/hook/cmake_prefix_path.ps1'
+[5.459s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/hook/cmake_prefix_path.dsv'
+[5.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/hook/cmake_prefix_path.sh'
+[5.460s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/lib'
+[5.460s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/bin'
+[5.460s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/lib/pkgconfig/piper_mujoco.pc'
+[5.460s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/lib/python3.10/site-packages'
+[5.460s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_mujoco/bin'
+[5.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.ps1'
+[5.461s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.dsv'
+[5.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.sh'
+[5.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.bash'
+[5.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_mujoco/share/piper_mujoco/package.zsh'
+[5.462s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_mujoco/share/colcon-core/packages/piper_mujoco)
+[6.955s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_msgs -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_msgs
+[6.956s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_msgs -- -j16 -l16
+[7.524s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_no_gripper_moveit
+[7.526s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_no_gripper_moveit -- -j16 -l16
+[7.626s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_no_gripper_moveit -- -j16 -l16
+[7.628s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_no_gripper_moveit
+[7.668s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_with_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_with_gripper_moveit -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_with_gripper_moveit
+[7.669s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_with_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_with_gripper_moveit -- -j16 -l16
+[7.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_with_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_with_gripper_moveit -- -j16 -l16
+[7.778s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_with_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_with_gripper_moveit
+[7.869s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_no_gripper_moveit)
+[7.870s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit' for CMake module files
+[7.870s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_no_gripper_moveit
+[7.871s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit' for CMake config files
+[7.872s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_no_gripper_moveit', 'cmake_prefix_path')
+[7.873s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/hook/cmake_prefix_path.ps1'
+[7.874s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/hook/cmake_prefix_path.dsv'
+[7.875s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/hook/cmake_prefix_path.sh'
+[7.875s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/bin'
+[7.875s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/lib/pkgconfig/piper_no_gripper_moveit.pc'
+[7.875s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/lib/python3.10/site-packages'
+[7.876s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/bin'
+[7.876s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.ps1'
+[7.877s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.dsv'
+[7.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.sh'
+[7.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.bash'
+[7.879s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.zsh'
+[7.879s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/colcon-core/packages/piper_no_gripper_moveit)
+[7.882s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_no_gripper_moveit)
+[7.883s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit' for CMake module files
+[7.883s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit' for CMake config files
+[7.884s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_no_gripper_moveit', 'cmake_prefix_path')
+[7.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/hook/cmake_prefix_path.ps1'
+[7.885s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/hook/cmake_prefix_path.dsv'
+[7.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/hook/cmake_prefix_path.sh'
+[7.886s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/bin'
+[7.887s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/lib/pkgconfig/piper_no_gripper_moveit.pc'
+[7.887s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/lib/python3.10/site-packages'
+[7.888s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/bin'
+[7.888s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.ps1'
+[7.889s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.dsv'
+[7.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.sh'
+[7.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.bash'
+[7.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.zsh'
+[7.892s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/colcon-core/packages/piper_no_gripper_moveit)
+[8.106s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_with_gripper_moveit)
+[8.107s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit' for CMake module files
+[8.108s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_with_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_with_gripper_moveit
+[8.109s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit' for CMake config files
+[8.110s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_with_gripper_moveit', 'cmake_prefix_path')
+[8.110s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/hook/cmake_prefix_path.ps1'
+[8.112s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/hook/cmake_prefix_path.dsv'
+[8.112s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/hook/cmake_prefix_path.sh'
+[8.113s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/bin'
+[8.113s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/lib/pkgconfig/piper_with_gripper_moveit.pc'
+[8.114s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/lib/python3.10/site-packages'
+[8.114s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/bin'
+[8.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.ps1'
+[8.115s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.dsv'
+[8.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.sh'
+[8.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.bash'
+[8.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.zsh'
+[8.117s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/colcon-core/packages/piper_with_gripper_moveit)
+[8.118s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_with_gripper_moveit)
+[8.118s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit' for CMake module files
+[8.119s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit' for CMake config files
+[8.120s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_with_gripper_moveit', 'cmake_prefix_path')
+[8.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/hook/cmake_prefix_path.ps1'
+[8.120s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/hook/cmake_prefix_path.dsv'
+[8.121s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/hook/cmake_prefix_path.sh'
+[8.122s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/bin'
+[8.122s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/lib/pkgconfig/piper_with_gripper_moveit.pc'
+[8.123s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/lib/python3.10/site-packages'
+[8.123s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/bin'
+[8.124s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.ps1'
+[8.125s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.dsv'
+[8.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.sh'
+[8.127s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.bash'
+[8.127s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/piper_with_gripper_moveit/package.zsh'
+[8.129s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_with_gripper_moveit/share/colcon-core/packages/piper_with_gripper_moveit)
+[10.274s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_msgs -- -j16 -l16
+[10.275s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/piper_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_msgs
+[10.663s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_msgs)
+[10.663s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs' for CMake module files
+[10.664s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/piper_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_msgs
+[10.665s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs' for CMake config files
+[10.665s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_msgs', 'cmake_prefix_path')
+[10.665s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/cmake_prefix_path.ps1'
+[10.666s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/cmake_prefix_path.dsv'
+[10.666s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/cmake_prefix_path.sh'
+[10.667s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/lib'
+[10.667s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_msgs', 'ld_library_path_lib')
+[10.667s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/ld_library_path_lib.ps1'
+[10.667s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/ld_library_path_lib.dsv'
+[10.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/ld_library_path_lib.sh'
+[10.668s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/bin'
+[10.668s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/lib/pkgconfig/piper_msgs.pc'
+[10.668s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/lib/python3.10/site-packages'
+[10.669s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/bin'
+[10.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.ps1'
+[10.669s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.dsv'
+[10.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.sh'
+[10.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.bash'
+[10.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.zsh'
+[10.671s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_msgs/share/colcon-core/packages/piper_msgs)
+[10.672s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(piper_msgs)
+[10.672s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs' for CMake module files
+[10.672s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs' for CMake config files
+[10.673s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_msgs', 'cmake_prefix_path')
+[10.673s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/cmake_prefix_path.ps1'
+[10.673s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/cmake_prefix_path.dsv'
+[10.674s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/cmake_prefix_path.sh'
+[10.674s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/lib'
+[10.674s] Level 1:colcon.colcon_core.shell:create_environment_hook('piper_msgs', 'ld_library_path_lib')
+[10.674s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/ld_library_path_lib.ps1'
+[10.675s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/ld_library_path_lib.dsv'
+[10.675s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/hook/ld_library_path_lib.sh'
+[10.675s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/bin'
+[10.675s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/lib/pkgconfig/piper_msgs.pc'
+[10.675s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/lib/python3.10/site-packages'
+[10.676s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/piper_msgs/bin'
+[10.676s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.ps1'
+[10.676s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.dsv'
+[10.677s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.sh'
+[10.678s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.bash'
+[10.678s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/piper_msgs/share/piper_msgs/package.zsh'
+[10.678s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/piper_msgs/share/colcon-core/packages/piper_msgs)
+[137.438s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_gazebo' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_gazebo -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_gazebo
+[137.439s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_gazebo': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_gazebo -- -j16 -l16
+[137.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_gazebo' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_gazebo -- -j16 -l16
+[137.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_gazebo': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_gazebo
+[137.643s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agile_piper_gazebo)
+[137.643s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo' for CMake module files
+[137.644s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_gazebo' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_gazebo
+[137.644s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo' for CMake config files
+[137.645s] Level 1:colcon.colcon_core.shell:create_environment_hook('agile_piper_gazebo', 'cmake_prefix_path')
+[137.645s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/hook/cmake_prefix_path.ps1'
+[137.645s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/hook/cmake_prefix_path.dsv'
+[137.646s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/hook/cmake_prefix_path.sh'
+[137.646s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/bin'
+[137.646s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/lib/pkgconfig/agile_piper_gazebo.pc'
+[137.647s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/lib/python3.10/site-packages'
+[137.647s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/bin'
+[137.647s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.ps1'
+[137.647s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.dsv'
+[137.648s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.sh'
+[137.648s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.bash'
+[137.648s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.zsh'
+[137.649s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/agile_piper_gazebo/share/colcon-core/packages/agile_piper_gazebo)
+[137.649s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agile_piper_gazebo)
+[137.650s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo' for CMake module files
+[137.650s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo' for CMake config files
+[137.650s] Level 1:colcon.colcon_core.shell:create_environment_hook('agile_piper_gazebo', 'cmake_prefix_path')
+[137.650s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/hook/cmake_prefix_path.ps1'
+[137.651s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/hook/cmake_prefix_path.dsv'
+[137.651s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/hook/cmake_prefix_path.sh'
+[137.651s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/bin'
+[137.651s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/lib/pkgconfig/agile_piper_gazebo.pc'
+[137.652s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/lib/python3.10/site-packages'
+[137.652s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_gazebo/bin'
+[137.652s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.ps1'
+[137.652s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.dsv'
+[137.653s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.sh'
+[137.653s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.bash'
+[137.653s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_gazebo/share/agile_piper_gazebo/package.zsh'
+[137.654s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/agile_piper_gazebo/share/colcon-core/packages/agile_piper_gazebo)
+[137.654s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/latoff/ros2_rave/src/agile_piper_bringup' with build type 'ament_cmake'
+[137.654s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/latoff/ros2_rave/src/agile_piper_bringup'
+[137.654s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[137.654s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[138.152s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_bringup': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_bringup -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_bringup
+[141.652s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_bringup' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_bringup -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_bringup
+[141.654s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_bringup': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_bringup -- -j16 -l16
+[141.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_bringup' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_bringup -- -j16 -l16
+[141.730s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/latoff/ros2_rave/build/agile_piper_bringup': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_bringup
+[141.844s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agile_piper_bringup)
+[141.844s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup' for CMake module files
+[141.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/latoff/ros2_rave/build/agile_piper_bringup' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_bringup
+[141.845s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup' for CMake config files
+[141.846s] Level 1:colcon.colcon_core.shell:create_environment_hook('agile_piper_bringup', 'cmake_prefix_path')
+[141.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/hook/cmake_prefix_path.ps1'
+[141.846s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/hook/cmake_prefix_path.dsv'
+[141.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/hook/cmake_prefix_path.sh'
+[141.847s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/bin'
+[141.847s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/lib/pkgconfig/agile_piper_bringup.pc'
+[141.847s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/lib/python3.10/site-packages'
+[141.847s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/bin'
+[141.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.ps1'
+[141.848s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.dsv'
+[141.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.sh'
+[141.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.bash'
+[141.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.zsh'
+[141.850s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/agile_piper_bringup/share/colcon-core/packages/agile_piper_bringup)
+[141.850s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agile_piper_bringup)
+[141.851s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup' for CMake module files
+[141.851s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup' for CMake config files
+[141.851s] Level 1:colcon.colcon_core.shell:create_environment_hook('agile_piper_bringup', 'cmake_prefix_path')
+[141.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/hook/cmake_prefix_path.ps1'
+[141.852s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/hook/cmake_prefix_path.dsv'
+[141.852s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/hook/cmake_prefix_path.sh'
+[141.852s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/bin'
+[141.852s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/lib/pkgconfig/agile_piper_bringup.pc'
+[141.853s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/lib/python3.10/site-packages'
+[141.853s] Level 1:colcon.colcon_core.environment:checking '/home/latoff/ros2_rave/install/agile_piper_bringup/bin'
+[141.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.ps1'
+[141.854s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.dsv'
+[141.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.sh'
+[141.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.bash'
+[141.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.zsh'
+[141.855s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/latoff/ros2_rave/install/agile_piper_bringup/share/colcon-core/packages/agile_piper_bringup)
+[141.855s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[141.855s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[141.855s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[141.855s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[141.974s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[141.974s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[141.974s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[141.974s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[141.974s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[141.974s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[141.975s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/latoff/ros2_rave/install/local_setup.ps1'
+[141.976s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/latoff/ros2_rave/install/_local_setup_util_ps1.py'
+[141.977s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/latoff/ros2_rave/install/setup.ps1'
+[141.978s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/latoff/ros2_rave/install/local_setup.sh'
+[141.979s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/latoff/ros2_rave/install/_local_setup_util_sh.py'
+[141.980s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/latoff/ros2_rave/install/setup.sh'
+[141.980s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/latoff/ros2_rave/install/local_setup.bash'
+[141.981s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/latoff/ros2_rave/install/setup.bash'
+[141.982s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/latoff/ros2_rave/install/local_setup.zsh'
+[141.983s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/latoff/ros2_rave/install/setup.zsh'

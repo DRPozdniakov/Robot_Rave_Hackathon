@@ -1,0 +1,8 @@
+{
+  "package_name": "piper_msgs",
+  "non_idl_tuples": [
+    "/home/latoff/ros2_rave/src/piper_ros/src/piper_msgs:msg/PiperStatusMsg.msg",
+    "/home/latoff/ros2_rave/src/piper_ros/src/piper_msgs:msg/PosCmd.msg",
+    "/home/latoff/ros2_rave/src/piper_ros/src/piper_msgs:srv/Enable.srv"
+  ]
+}

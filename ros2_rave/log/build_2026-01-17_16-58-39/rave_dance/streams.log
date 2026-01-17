@@ -1,0 +1,27 @@
+[1.072s] Invoking command in '/home/latoff/ros2_rave/build/rave_dance': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/rave_dance/build --no-deps symlink_data
+[1.492s] running develop
+[1.800s] running egg_info
+[1.826s] writing rave_dance.egg-info/PKG-INFO
+[1.826s] writing dependency_links to rave_dance.egg-info/dependency_links.txt
+[1.827s] writing entry points to rave_dance.egg-info/entry_points.txt
+[1.827s] writing requirements to rave_dance.egg-info/requires.txt
+[1.827s] writing top-level names to rave_dance.egg-info/top_level.txt
+[1.892s] reading manifest file 'rave_dance.egg-info/SOURCES.txt'
+[1.893s] writing manifest file 'rave_dance.egg-info/SOURCES.txt'
+[1.920s] running build_ext
+[1.920s] Creating /home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages/rave-dance.egg-link (link to .)
+[1.921s] Installing dance_api_server script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[1.921s] Installing dance_cli script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[1.922s] Installing dance_selector_node script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[1.922s] Installing motion_executor script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[1.922s] Installing ws_bridge script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+[1.923s] 
+[1.923s] Installed /home/latoff/ros2_rave/build/rave_dance
+[1.923s] running symlink_data
+[1.923s] symbolically linking /home/latoff/ros2_rave/build/rave_dance/motions/program_16_tecktonik_glide.yaml -> /home/latoff/ros2_rave/install/rave_dance/share/rave_dance/motions
+[1.924s] symbolically linking /home/latoff/ros2_rave/build/rave_dance/motions/program_13_tecktonik_mil.yaml -> /home/latoff/ros2_rave/install/rave_dance/share/rave_dance/motions
+[1.924s] symbolically linking /home/latoff/ros2_rave/build/rave_dance/motions/program_15_tecktonik_wave.yaml -> /home/latoff/ros2_rave/install/rave_dance/share/rave_dance/motions
+[1.925s] symbolically linking /home/latoff/ros2_rave/build/rave_dance/motions/program_17_tecktonik_combo.yaml -> /home/latoff/ros2_rave/install/rave_dance/share/rave_dance/motions
+[1.925s] symbolically linking /home/latoff/ros2_rave/build/rave_dance/motions/program_18_tecktonik_bass.yaml -> /home/latoff/ros2_rave/install/rave_dance/share/rave_dance/motions
+[1.926s] symbolically linking /home/latoff/ros2_rave/build/rave_dance/motions/program_14_tecktonik_piston.yaml -> /home/latoff/ros2_rave/install/rave_dance/share/rave_dance/motions
+[1.973s] Invoked command in '/home/latoff/ros2_rave/build/rave_dance' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/rave_dance/build --no-deps symlink_data

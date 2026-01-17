@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/latoff/ros2_rave/build/piper_msgs/cmake_install.cmake",
+		"/home/latoff/ros2_rave/build/piper_msgs/piper_msgs__py/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

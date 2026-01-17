@@ -1,0 +1,115 @@
+# Tecktonik Pump - Rhythmic pumping motion
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "pump"
+id: 12
+duration: 7.0
+description: "Rhythmic pumping up and down"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start mid position
+  - time: 0.0
+    positions: [0.0, 1.2, -1.0, 0.0, 0.0, 0.0]
+
+  # Pump up
+  - time: 0.22
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  # Pump down
+  - time: 0.44
+    positions: [0.0, 1.5, -1.3, 0.0, 0.0, 0.0]
+
+  # Pump up
+  - time: 0.66
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  # Pump down
+  - time: 0.88
+    positions: [0.0, 1.5, -1.3, 0.0, 0.0, 0.0]
+
+  # Pump up with twist right
+  - time: 1.1
+    positions: [0.4, 0.7, -0.4, 0.2, 0.1, 0.4]
+
+  # Pump down
+  - time: 1.32
+    positions: [0.4, 1.4, -1.2, 0.2, 0.0, 0.4]
+
+  # Pump up twist left
+  - time: 1.54
+    positions: [-0.4, 0.7, -0.4, -0.2, -0.1, -0.4]
+
+  # Pump down
+  - time: 1.76
+    positions: [-0.4, 1.4, -1.2, -0.2, 0.0, -0.4]
+
+  # Center pump sequence
+  - time: 1.98
+    positions: [0.0, 0.6, -0.3, 0.0, 0.0, 0.0]
+
+  - time: 2.2
+    positions: [0.0, 1.6, -1.4, 0.0, 0.0, 0.0]
+
+  - time: 2.42
+    positions: [0.0, 0.6, -0.3, 0.0, 0.0, 0.0]
+
+  - time: 2.64
+    positions: [0.0, 1.6, -1.4, 0.0, 0.0, 0.0]
+
+  # Side pump right
+  - time: 2.86
+    positions: [0.6, 0.8, -0.5, 0.3, 0.2, 0.5]
+
+  - time: 3.08
+    positions: [0.6, 1.3, -1.1, 0.3, 0.0, 0.5]
+
+  - time: 3.3
+    positions: [0.6, 0.8, -0.5, 0.3, 0.2, 0.5]
+
+  # Side pump left
+  - time: 3.52
+    positions: [-0.6, 0.8, -0.5, -0.3, -0.2, -0.5]
+
+  - time: 3.74
+    positions: [-0.6, 1.3, -1.1, -0.3, 0.0, -0.5]
+
+  - time: 3.96
+    positions: [-0.6, 0.8, -0.5, -0.3, -0.2, -0.5]
+
+  # Fast pump finale
+  - time: 4.18
+    positions: [0.0, 0.7, -0.4, 0.0, 0.0, 0.0]
+
+  - time: 4.35
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 4.52
+    positions: [0.0, 0.7, -0.4, 0.0, 0.0, 0.0]
+
+  - time: 4.69
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 4.86
+    positions: [0.0, 0.7, -0.4, 0.0, 0.0, 0.0]
+
+  - time: 5.03
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 5.2
+    positions: [0.0, 0.7, -0.4, 0.0, 0.0, 0.0]
+
+  - time: 5.37
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  # Final pump up hold
+  - time: 5.6
+    positions: [0.0, 0.5, -0.2, 0.0, 0.2, 0.0]
+
+  - time: 6.2
+    positions: [0.0, 0.5, -0.2, 0.0, 0.2, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

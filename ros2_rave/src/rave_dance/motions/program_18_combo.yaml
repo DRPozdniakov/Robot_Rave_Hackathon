@@ -1,0 +1,94 @@
+# Tecktonik Combo - Mixed signature moves
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "combo"
+id: 18
+duration: 7.0
+description: "Combined signature Tecktonik moves"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # INTRO - Rise
+  - time: 0.0
+    positions: [0.0, 2.0, -2.0, 0.0, 0.0, 0.0]
+
+  - time: 0.35
+    positions: [0.0, 1.2, -1.0, 0.0, 0.0, 0.0]
+
+  - time: 0.55
+    positions: [0.0, 0.7, -0.4, 0.0, 0.0, 0.0]
+
+  # PISTON - Quick punches
+  - time: 0.8
+    positions: [0.6, 0.9, -0.5, 0.3, 0.2, 0.6]
+
+  - time: 1.0
+    positions: [0.0, 1.2, -0.9, 0.0, 0.0, 0.0]
+
+  - time: 1.2
+    positions: [-0.6, 0.9, -0.5, -0.3, -0.2, -0.6]
+
+  - time: 1.4
+    positions: [0.0, 1.2, -0.9, 0.0, 0.0, 0.0]
+
+  # WAVE - Flowing
+  - time: 1.65
+    positions: [0.4, 0.9, -0.6, 0.3, 0.2, 0.4]
+
+  - time: 1.9
+    positions: [0.5, 0.85, -0.55, 0.4, 0.3, 0.6]
+
+  - time: 2.15
+    positions: [-0.4, 0.9, -0.6, -0.3, -0.2, -0.4]
+
+  - time: 2.4
+    positions: [-0.5, 0.85, -0.55, -0.4, -0.3, -0.6]
+
+  # GLIDE - Sweep
+  - time: 2.75
+    positions: [1.0, 0.8, -0.5, 0.4, 0.2, 0.7]
+
+  - time: 3.2
+    positions: [-1.0, 0.8, -0.5, -0.4, -0.2, -0.7]
+
+  # MIL - Half circle
+  - time: 3.55
+    positions: [0.6, 0.7, -0.4, 0.3, 0.2, 0.5]
+
+  - time: 3.9
+    positions: [0.8, 1.4, -1.2, 0.4, 0.0, 0.6]
+
+  - time: 4.25
+    positions: [0.0, 1.8, -1.6, 0.0, 0.0, 0.0]
+
+  - time: 4.6
+    positions: [-0.8, 1.4, -1.2, -0.4, 0.0, -0.6]
+
+  - time: 4.95
+    positions: [-0.6, 0.7, -0.4, -0.3, -0.2, -0.5]
+
+  # LOCK & POP - Sharp stops
+  - time: 5.2
+    positions: [0.5, 0.8, -0.5, 0.3, 0.1, 0.4]
+
+  - time: 5.4
+    positions: [0.5, 0.8, -0.5, 0.3, 0.1, 0.4]
+
+  - time: 5.55
+    positions: [-0.5, 0.8, -0.5, -0.3, -0.1, -0.4]
+
+  - time: 5.75
+    positions: [-0.5, 0.8, -0.5, -0.3, -0.1, -0.4]
+
+  # FINALE - Power pose
+  - time: 6.0
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  # Hold
+  - time: 6.5
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

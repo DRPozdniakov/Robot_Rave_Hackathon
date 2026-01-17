@@ -1,0 +1,58 @@
+[0.000000] (-) TimerEvent: {}
+[0.000062] (-) JobUnselected: {'identifier': 'agile_piper_bringup'}
+[0.000122] (-) JobUnselected: {'identifier': 'agile_piper_description'}
+[0.000170] (-) JobUnselected: {'identifier': 'agile_piper_gazebo'}
+[0.000216] (-) JobUnselected: {'identifier': 'piper'}
+[0.000262] (-) JobUnselected: {'identifier': 'piper_description'}
+[0.000308] (-) JobUnselected: {'identifier': 'piper_gazebo'}
+[0.000353] (-) JobUnselected: {'identifier': 'piper_humble'}
+[0.000370] (-) JobUnselected: {'identifier': 'piper_msgs'}
+[0.000383] (-) JobUnselected: {'identifier': 'piper_mujoco'}
+[0.000396] (-) JobUnselected: {'identifier': 'piper_no_gripper_moveit'}
+[0.000439] (-) JobUnselected: {'identifier': 'piper_with_gripper_moveit'}
+[0.000489] (rave_dance) JobQueued: {'identifier': 'rave_dance', 'dependencies': OrderedDict()}
+[0.001191] (rave_dance) JobStarted: {'identifier': 'rave_dance'}
+[0.099337] (-) TimerEvent: {}
+[0.199543] (-) TimerEvent: {}
+[0.300188] (-) TimerEvent: {}
+[0.400448] (-) TimerEvent: {}
+[0.500682] (-) TimerEvent: {}
+[0.601010] (-) TimerEvent: {}
+[0.701221] (-) TimerEvent: {}
+[0.801456] (-) TimerEvent: {}
+[0.901756] (-) TimerEvent: {}
+[1.001978] (-) TimerEvent: {}
+[1.102218] (-) TimerEvent: {}
+[1.193522] (rave_dance) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/latoff/ros2_rave/build/rave_dance/build', '--no-deps', 'symlink_data'], 'cwd': '/home/latoff/ros2_rave/build/rave_dance', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'USER': 'latoff', 'CLAUDE_CODE_ENTRYPOINT': 'cli', 'GIT_EDITOR': 'true', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/latoff', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/latoff', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', '_CE_M': '', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', '_CONDA_ROOT': '/home/latoff/miniconda3', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'latoff', 'NAME': 'LAPTOP-QOJTRPGL', 'WSL_INTEROP': '/run/WSL/565_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE': 'delta', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/latoff/.local/bin:/home/latoff/miniconda3/bin:/home/latoff/miniconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/intel64/libfabric/bin:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/intel64/libfabric/bin/utils:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/intel64/bin:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/ia32:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/intel64:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0:/mnt/c/WINDOWS/System32/OpenSSH:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/drpoz/AppData/Local/Programs/Python/Python312:/mnt/c/XIMEA/API/xiAPI:/mnt/c/Program Files/ChromeDriver:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn:/mnt/c/Program Files (x86)/Microsoft SQL Server/120/Tools/Binn:/mnt/c/Program Files/Microsoft SQL Server/120/Tools/Binn:/mnt/c/Program Files/Microsoft SQL Server/120/DTS/Binn:/mnt/c/Program Files (x86)/Microsoft SQL Server/120/Tools/Binn/ManagementStudio:/mnt/c/Program Files (x86)/Microsoft SQL Server/120/DTS/Binn:/mnt/c/PROGRA~2/FANUC/Shared/UTILIT~1:/mnt/c/PROGRA~2/FANUC/WinOLPC/bin:/mnt/c/Program Files (x86)/FANUC/WinOLPC/bin:/mnt/c/Program Files/dotnet:/mnt/c/Program Files/PuTTY:/mnt/c/Users/drpoz/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/msys64/ucrt64/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/LLVM/bin:/mnt/c/Program Files (x86)/LLVM/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/150/DTS/Binn:/mnt/c/Program Files/Azure Data Studio/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/150/Tools/Binn:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn:/mnt/c/Program Files/Microsoft SQL Server/150/DTS/Binn:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn:/mnt/c/Program Files/nodejs:/mnt/c/Program Files/NVIDIA Corporation/SDK Manager:/mnt/c/Program Files/usbipd-win:/mnt/c/Users/drpoz/.local/bin:/mnt/c/Users/drpoz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/JetBrains/PyCharm 2023.3.3/bin:/mnt/c/Users/drpoz/OneDrive/Desktop/Dronomer/VirtualLab:/mnt/c/Users/drpoz/AppData/Local/Programs/Python/Python312:/mnt/c/Program Files/JetBrains/CLion 2023.3.4/bin:/mnt/c/Users/drpoz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/drpoz/.dotnet/tools:/mnt/c/Users/drpoz/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/Graphviz/bin:/mnt/c/Users/drpoz/AppData/Local/Programs/Ollama:/mnt/c/Program Files/FFmpeg/ffmpeg-master-latest-win64-gpl-shared/bin:/mnt/c/Program Files/Release-24.08.0-0/poppler-24.08.0/Library/bin:/mnt/c/Program Files/Tesseract-OCR:/mnt/c/Program Files/LibreOffice/program:/mnt/c/Users/drpoz/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Program Files/Azure Data Studio/bin:/mnt/c/Users/drpoz/AppData/Roaming/npm:/snap/bin', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/latoff/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CLAUDECODE': '1', '_CONDA_EXE': '/home/latoff/miniconda3/bin/conda', 'PWD': '/home/latoff/ros2_rave/build/rave_dance', 'CONDA_EXE': '/home/latoff/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/latoff/ros2_rave/build/rave_dance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'CONDA_PREFIX': '/home/latoff/miniconda3', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'WSLENV': ''}, 'shell': False}
+[1.202355] (-) TimerEvent: {}
+[1.302560] (-) TimerEvent: {}
+[1.402755] (-) TimerEvent: {}
+[1.502943] (-) TimerEvent: {}
+[1.603183] (-) TimerEvent: {}
+[1.619908] (rave_dance) StdoutLine: {'line': b'running develop\n'}
+[1.703341] (-) TimerEvent: {}
+[1.803579] (-) TimerEvent: {}
+[1.903823] (-) TimerEvent: {}
+[1.929032] (rave_dance) StdoutLine: {'line': b'running egg_info\n'}
+[1.954519] (rave_dance) StdoutLine: {'line': b'writing rave_dance.egg-info/PKG-INFO\n'}
+[1.955731] (rave_dance) StdoutLine: {'line': b'writing dependency_links to rave_dance.egg-info/dependency_links.txt\n'}
+[1.956214] (rave_dance) StdoutLine: {'line': b'writing entry points to rave_dance.egg-info/entry_points.txt\n'}
+[1.956874] (rave_dance) StdoutLine: {'line': b'writing requirements to rave_dance.egg-info/requires.txt\n'}
+[1.957371] (rave_dance) StdoutLine: {'line': b'writing top-level names to rave_dance.egg-info/top_level.txt\n'}
+[2.003960] (-) TimerEvent: {}
+[2.017925] (rave_dance) StdoutLine: {'line': b"reading manifest file 'rave_dance.egg-info/SOURCES.txt'\n"}
+[2.020406] (rave_dance) StdoutLine: {'line': b"writing manifest file 'rave_dance.egg-info/SOURCES.txt'\n"}
+[2.044655] (rave_dance) StdoutLine: {'line': b'running build_ext\n'}
+[2.045010] (rave_dance) StdoutLine: {'line': b'Creating /home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages/rave-dance.egg-link (link to .)\n'}
+[2.045736] (rave_dance) StdoutLine: {'line': b'Installing dance_api_server script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance\n'}
+[2.045975] (rave_dance) StdoutLine: {'line': b'Installing dance_cli script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance\n'}
+[2.046165] (rave_dance) StdoutLine: {'line': b'Installing dance_selector_node script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance\n'}
+[2.046429] (rave_dance) StdoutLine: {'line': b'Installing motion_executor script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance\n'}
+[2.046687] (rave_dance) StdoutLine: {'line': b'Installing ws_bridge script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance\n'}
+[2.047197] (rave_dance) StdoutLine: {'line': b'\n'}
+[2.047293] (rave_dance) StdoutLine: {'line': b'Installed /home/latoff/ros2_rave/build/rave_dance\n'}
+[2.047349] (rave_dance) StdoutLine: {'line': b'running symlink_data\n'}
+[2.099044] (rave_dance) CommandEnded: {'returncode': 0}
+[2.104126] (-) TimerEvent: {}
+[2.128127] (rave_dance) JobEnded: {'identifier': 'rave_dance', 'rc': 0}
+[2.128777] (-) EventReactorShutdown: {}

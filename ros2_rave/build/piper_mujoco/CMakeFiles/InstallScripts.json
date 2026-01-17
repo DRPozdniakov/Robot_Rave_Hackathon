@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/latoff/ros2_rave/build/piper_mujoco/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

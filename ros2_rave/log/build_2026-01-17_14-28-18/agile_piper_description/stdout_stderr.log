@@ -1,0 +1,58 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (3.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/latoff/ros2_rave/build/agile_piper_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/urdf/.gitkeep
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/urdf/piper_description.urdf
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/urdf/piper_gazebo.urdf.xacro
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/.gitkeep
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/base_link.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/gripper_base.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link1.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link2.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link3.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link4.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link5.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link6.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link7.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link8.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/teach_base.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/teach_link7.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/teach_link8.STL
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/rviz/.gitkeep
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/config/.gitkeep
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/launch/.gitkeep
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/ament_index/resource_index/package_run_dependencies/agile_piper_description
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/ament_index/resource_index/parent_prefix_path/agile_piper_description
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/path.sh
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/path.dsv
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.bash
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.sh
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.zsh
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.dsv
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.dsv
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/ament_index/resource_index/packages/agile_piper_description
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/cmake/agile_piper_descriptionConfig.cmake
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/cmake/agile_piper_descriptionConfig-version.cmake
+-- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.xml

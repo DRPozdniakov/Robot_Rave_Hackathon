@@ -1,0 +1,65 @@
+# Tecktonik Mil (Windmill) - Circular rotation
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "mil_windmill"
+id: 2
+duration: 7.0
+description: "Classic windmill circular arm rotation"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start up
+  - time: 0.0
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  # Circle 1: Right high
+  - time: 0.6
+    positions: [0.8, 0.7, -0.4, 0.3, 0.2, 0.5]
+
+  # Right low
+  - time: 1.2
+    positions: [1.2, 1.5, -1.3, 0.4, 0.0, 0.8]
+
+  # Center low
+  - time: 1.75
+    positions: [0.0, 2.0, -1.8, 0.0, 0.0, 0.0]
+
+  # Left low
+  - time: 2.3
+    positions: [-1.2, 1.5, -1.3, -0.4, 0.0, -0.8]
+
+  # Left high
+  - time: 2.9
+    positions: [-0.8, 0.7, -0.4, -0.3, -0.2, -0.5]
+
+  # Top - complete circle 1
+  - time: 3.5
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  # Circle 2: Faster
+  - time: 3.9
+    positions: [0.9, 0.7, -0.4, 0.3, 0.2, 0.6]
+
+  - time: 4.3
+    positions: [1.0, 1.6, -1.4, 0.4, 0.0, 0.7]
+
+  - time: 4.7
+    positions: [0.0, 2.0, -1.8, 0.0, 0.0, 0.0]
+
+  - time: 5.1
+    positions: [-1.0, 1.6, -1.4, -0.4, 0.0, -0.7]
+
+  - time: 5.5
+    positions: [-0.9, 0.7, -0.4, -0.3, -0.2, -0.6]
+
+  # Finish flourish
+  - time: 6.0
+    positions: [0.0, 0.6, -0.3, 0.0, 0.0, 0.0]
+
+  - time: 6.3
+    positions: [0.0, 0.6, -0.3, 0.0, 0.4, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

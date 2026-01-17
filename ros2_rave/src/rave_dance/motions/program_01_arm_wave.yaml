@@ -1,0 +1,70 @@
+# Tecktonik Arm Wave - Flowing wave through joints
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "arm_wave"
+id: 1
+duration: 7.0
+description: "Flowing wave motion rippling through arm"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start extended
+  - time: 0.0
+    positions: [0.0, 1.2, -0.8, 0.0, 0.0, 0.0]
+
+  # Wave 1: Base initiates
+  - time: 0.4
+    positions: [0.5, 1.2, -0.8, 0.0, 0.0, 0.0]
+
+  # Wave travels to shoulder
+  - time: 0.7
+    positions: [0.5, 0.9, -0.8, 0.0, 0.0, 0.0]
+
+  # Wave to elbow
+  - time: 1.0
+    positions: [0.5, 0.9, -0.5, 0.0, 0.0, 0.0]
+
+  # Wave to wrist
+  - time: 1.3
+    positions: [0.5, 0.9, -0.5, 0.4, 0.3, 0.6]
+
+  # Wave 2: Reverse
+  - time: 1.75
+    positions: [-0.5, 1.2, -0.8, 0.0, 0.0, 0.0]
+
+  - time: 2.1
+    positions: [-0.5, 0.9, -0.8, 0.0, 0.0, 0.0]
+
+  - time: 2.4
+    positions: [-0.5, 0.9, -0.5, 0.0, 0.0, 0.0]
+
+  - time: 2.7
+    positions: [-0.5, 0.9, -0.5, -0.4, -0.3, -0.6]
+
+  # Wave 3: Up wave
+  - time: 3.5
+    positions: [0.0, 1.6, -1.4, 0.0, 0.0, 0.0]
+
+  - time: 3.9
+    positions: [0.0, 1.0, -0.8, 0.0, 0.0, 0.0]
+
+  - time: 4.3
+    positions: [0.0, 0.7, -0.4, 0.0, 0.4, 0.0]
+
+  # Wave 4: Double wave
+  - time: 4.8
+    positions: [0.4, 0.8, -0.5, 0.3, 0.2, 0.4]
+
+  - time: 5.2
+    positions: [-0.4, 0.8, -0.5, -0.3, -0.2, -0.4]
+
+  - time: 5.6
+    positions: [0.4, 0.8, -0.5, 0.3, 0.2, 0.4]
+
+  - time: 6.0
+    positions: [-0.4, 0.8, -0.5, -0.3, -0.2, -0.4]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

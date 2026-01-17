@@ -1,0 +1,82 @@
+# Tecktonik Twist - Rotational twisting moves
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "twist"
+id: 14
+duration: 7.0
+description: "Rotational twisting movements"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start extended
+  - time: 0.0
+    positions: [0.0, 1.0, -0.7, 0.0, 0.0, 0.0]
+
+  # Twist right - base leads
+  - time: 0.45
+    positions: [0.8, 0.9, -0.6, 0.3, 0.2, 0.6]
+
+  # Continue twist
+  - time: 0.9
+    positions: [1.2, 0.85, -0.55, 0.5, 0.3, 1.2]
+
+  # Hold
+  - time: 1.2
+    positions: [1.2, 0.85, -0.55, 0.5, 0.3, 1.2]
+
+  # Twist left
+  - time: 1.65
+    positions: [-0.8, 0.9, -0.6, -0.3, -0.2, -0.6]
+
+  - time: 2.1
+    positions: [-1.2, 0.85, -0.55, -0.5, -0.3, -1.2]
+
+  # Hold
+  - time: 2.4
+    positions: [-1.2, 0.85, -0.55, -0.5, -0.3, -1.2]
+
+  # Center
+  - time: 2.85
+    positions: [0.0, 1.0, -0.7, 0.0, 0.0, 0.0]
+
+  # Quick twist sequence
+  - time: 3.15
+    positions: [0.6, 0.9, -0.6, 0.3, 0.2, 0.8]
+
+  - time: 3.45
+    positions: [-0.6, 0.9, -0.6, -0.3, -0.2, -0.8]
+
+  - time: 3.75
+    positions: [0.6, 0.9, -0.6, 0.3, 0.2, 0.8]
+
+  - time: 4.05
+    positions: [-0.6, 0.9, -0.6, -0.3, -0.2, -0.8]
+
+  # Full rotation twist
+  - time: 4.4
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, 1.5]
+
+  - time: 4.75
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, -1.5]
+
+  - time: 5.1
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, 1.5]
+
+  - time: 5.45
+    positions: [0.0, 0.8, -0.5, 0.0, 0.0, -1.5]
+
+  # Final twist pose
+  - time: 5.8
+    positions: [0.5, 0.7, -0.4, 0.3, 0.2, 0.8]
+
+  - time: 6.15
+    positions: [0.5, 0.7, -0.4, 0.3, 0.2, 0.8]
+
+  # Unwind
+  - time: 6.5
+    positions: [0.0, 0.9, -0.6, 0.0, 0.0, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

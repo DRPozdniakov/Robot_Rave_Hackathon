@@ -1,0 +1,103 @@
+# Motion Template for Piper Robot Dance Programs
+# Copy this file and modify for each new dance program
+# Robot: AgileX Piper (6-DOF manipulator + gripper)
+
+# ============================================
+# METADATA
+# ============================================
+name: "template"              # Short name (lowercase, no spaces)
+id: -1                        # Program ID (0-19)
+duration: 3.0                 # Total duration in seconds
+description: "Template motion - copy and modify"
+
+# ============================================
+# PIPER JOINT CONFIGURATION (from URDF)
+# ============================================
+joint_names:
+  - joint1              # Base rotation
+  - joint2              # Shoulder
+  - joint3              # Elbow
+  - joint4              # Wrist 1
+  - joint5              # Wrist 2
+  - joint6              # Wrist 3 / End effector
+
+# ============================================
+# JOINT LIMITS (from piper_description.urdf)
+# ============================================
+# THESE ARE THE ACTUAL LIMITS - DO NOT EXCEED!
+joint_limits:
+  joint1: {min: -2.618, max: 2.618, vel: 5.0}    # ±150° base rotation
+  joint2: {min: 0.0, max: 3.14, vel: 5.0}        # 0° to 180° shoulder
+  joint3: {min: -2.967, max: 0.0, vel: 5.0}      # -170° to 0° elbow
+  joint4: {min: -1.745, max: 1.745, vel: 5.0}    # ±100° wrist 1
+  joint5: {min: -1.22, max: 1.22, vel: 5.0}      # ±70° wrist 2
+  joint6: {min: -2.0944, max: 2.0944, vel: 3.0}  # ±120° wrist 3
+
+# Gripper joints (prismatic, meters)
+gripper_limits:
+  joint7: {min: 0.0, max: 0.035, vel: 1.0}       # Right finger
+  joint8: {min: -0.035, max: 0.0, vel: 1.0}      # Left finger
+
+# ============================================
+# HOME POSITION
+# ============================================
+# Safe starting position
+home_position: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]
+
+# ============================================
+# WAYPOINTS
+# ============================================
+# Each waypoint: target state at specific time
+#
+# Fields:
+#   time: seconds from start
+#   positions: [joint1, joint2, joint3, joint4, joint5, joint6] in radians
+#   velocities: (optional) in rad/s
+#
+# RULES:
+#   - Start and end at home_position
+#   - Stay within joint_limits!
+#   - Max velocities: 5 rad/s (joints 1-5), 3 rad/s (joint 6)
+
+waypoints:
+  # Start at home
+  - time: 0.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]
+    velocities: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+  # Motion 1
+  - time: 1.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]
+    velocities: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+  # Motion 2
+  - time: 2.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]
+    velocities: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+  # Return to home
+  - time: 3.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]
+    velocities: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+# ============================================
+# MOTION PARAMETERS
+# ============================================
+parameters:
+  max_velocity: 3.0           # Conservative max (rad/s)
+  max_acceleration: 2.0       # Max acceleration (rad/s^2)
+  interpolation: "cubic"      # linear, cubic, quintic
+  return_to_home: true
+
+# ============================================
+# QUICK REFERENCE - JOINT ANGLES IN DEGREES
+# ============================================
+# joint1: -150° to +150° (base rotation)
+# joint2:    0° to +180° (shoulder - up only)
+# joint3: -170° to   0° (elbow - down only)
+# joint4: -100° to +100° (wrist pitch)
+# joint5:  -70° to  +70° (wrist roll)
+# joint6: -120° to +120° (end effector rotation)
+#
+# CONVERSION: degrees × 0.01745 = radians
+#             radians × 57.2958 = degrees

@@ -1,0 +1,14 @@
+{
+  "name": "audio-pattern-detector",
+  "version": "1.0.0",
+  "description": "Real-time audio pattern detection and event emission",
+  "main": "app.js",
+  "scripts": {},
+  "dependencies": {
+    "node-record-lpcm16": "^1.0.1"
+  },
+  "devDependencies": {},
+  "keywords": ["audio", "pattern", "beat", "detection", "tempo"],
+  "author": "",
+  "license": "MIT"
+}

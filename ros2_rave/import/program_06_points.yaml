@@ -1,0 +1,97 @@
+# Tecktonik Points - Sharp angular positions
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "points"
+id: 6
+duration: 7.0
+description: "Sharp angular pointing positions"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start
+  - time: 0.0
+    positions: [0.0, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  # Point 1: Up right
+  - time: 0.4
+    positions: [0.6, 0.6, -0.3, 0.3, 0.2, 0.5]
+
+  # Hold
+  - time: 0.65
+    positions: [0.6, 0.6, -0.3, 0.3, 0.2, 0.5]
+
+  # Point 2: Down left
+  - time: 0.9
+    positions: [-0.8, 1.8, -1.5, -0.4, -0.2, -0.6]
+
+  # Hold
+  - time: 1.15
+    positions: [-0.8, 1.8, -1.5, -0.4, -0.2, -0.6]
+
+  # Point 3: Side right
+  - time: 1.4
+    positions: [1.2, 1.0, -0.6, 0.5, 0.0, 0.8]
+
+  # Hold
+  - time: 1.65
+    positions: [1.2, 1.0, -0.6, 0.5, 0.0, 0.8]
+
+  # Point 4: Up center
+  - time: 1.9
+    positions: [0.0, 0.5, -0.2, 0.0, 0.0, 0.0]
+
+  # Hold
+  - time: 2.15
+    positions: [0.0, 0.5, -0.2, 0.0, 0.0, 0.0]
+
+  # Point 5: Side left
+  - time: 2.4
+    positions: [-1.2, 1.0, -0.6, -0.5, 0.0, -0.8]
+
+  # Hold
+  - time: 2.65
+    positions: [-1.2, 1.0, -0.6, -0.5, 0.0, -0.8]
+
+  # Rapid points
+  - time: 2.9
+    positions: [0.5, 0.7, -0.4, 0.3, 0.2, 0.4]
+
+  - time: 3.15
+    positions: [-0.5, 0.7, -0.4, -0.3, -0.2, -0.4]
+
+  - time: 3.4
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  - time: 3.65
+    positions: [0.8, 1.2, -0.8, 0.4, 0.0, 0.6]
+
+  - time: 3.9
+    positions: [-0.8, 1.2, -0.8, -0.4, 0.0, -0.6]
+
+  # Box pattern
+  - time: 4.2
+    positions: [0.6, 0.6, -0.3, 0.3, 0.2, 0.4]
+
+  - time: 4.5
+    positions: [0.6, 1.4, -1.2, 0.3, 0.0, 0.4]
+
+  - time: 4.8
+    positions: [-0.6, 1.4, -1.2, -0.3, 0.0, -0.4]
+
+  - time: 5.1
+    positions: [-0.6, 0.6, -0.3, -0.3, -0.2, -0.4]
+
+  # Final points
+  - time: 5.4
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  - time: 5.8
+    positions: [0.7, 0.8, -0.5, 0.4, 0.2, 0.6]
+
+  - time: 6.2
+    positions: [-0.7, 0.8, -0.5, -0.4, -0.2, -0.6]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

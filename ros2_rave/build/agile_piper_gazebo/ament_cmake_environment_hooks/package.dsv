@@ -1,0 +1,4 @@
+source;share/agile_piper_gazebo/local_setup.bash
+source;share/agile_piper_gazebo/local_setup.dsv
+source;share/agile_piper_gazebo/local_setup.sh
+source;share/agile_piper_gazebo/local_setup.zsh

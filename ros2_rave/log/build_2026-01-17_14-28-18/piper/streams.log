@@ -1,0 +1,29 @@
+[1.192s] Invoking command in '/home/latoff/ros2_rave/build/piper': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/piper/build --no-deps symlink_data
+[1.544s] running develop
+[1.811s] running egg_info
+[1.811s] creating piper.egg-info
+[1.832s] writing piper.egg-info/PKG-INFO
+[1.832s] writing dependency_links to piper.egg-info/dependency_links.txt
+[1.832s] writing entry points to piper.egg-info/entry_points.txt
+[1.833s] writing requirements to piper.egg-info/requires.txt
+[1.833s] writing top-level names to piper.egg-info/top_level.txt
+[1.833s] writing manifest file 'piper.egg-info/SOURCES.txt'
+[1.881s] reading manifest file 'piper.egg-info/SOURCES.txt'
+[1.882s] writing manifest file 'piper.egg-info/SOURCES.txt'
+[1.904s] running build_ext
+[1.904s] Creating /home/latoff/ros2_rave/install/piper/lib/python3.10/site-packages/piper.egg-link (link to .)
+[1.904s] Installing piper_read_slave_joint script to /home/latoff/ros2_rave/install/piper/lib/piper
+[1.904s] Installing piper_single_ctrl script to /home/latoff/ros2_rave/install/piper/lib/piper
+[1.905s] 
+[1.905s] Installed /home/latoff/ros2_rave/build/piper
+[1.906s] running symlink_data
+[1.906s] creating /home/latoff/ros2_rave/install/piper/share/ament_index
+[1.906s] creating /home/latoff/ros2_rave/install/piper/share/ament_index/resource_index
+[1.907s] creating /home/latoff/ros2_rave/install/piper/share/ament_index/resource_index/packages
+[1.908s] symbolically linking /home/latoff/ros2_rave/build/piper/resource/piper -> /home/latoff/ros2_rave/install/piper/share/ament_index/resource_index/packages
+[1.908s] symbolically linking /home/latoff/ros2_rave/build/piper/package.xml -> /home/latoff/ros2_rave/install/piper/share/piper
+[1.908s] creating /home/latoff/ros2_rave/install/piper/share/piper/launch
+[1.910s] symbolically linking /home/latoff/ros2_rave/build/piper/launch/start_single_piper.launch.py -> /home/latoff/ros2_rave/install/piper/share/piper/launch
+[1.910s] symbolically linking /home/latoff/ros2_rave/build/piper/launch/start_two_piper.launch.py -> /home/latoff/ros2_rave/install/piper/share/piper/launch
+[1.910s] symbolically linking /home/latoff/ros2_rave/build/piper/launch/start_single_piper_rviz.launch.py -> /home/latoff/ros2_rave/install/piper/share/piper/launch
+[1.944s] Invoked command in '/home/latoff/ros2_rave/build/piper' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/latoff/ros2_rave/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/latoff/ros2_rave/build/piper/build --no-deps symlink_data

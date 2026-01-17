@@ -1,0 +1,27 @@
+[0.010s] Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+[0.134s] Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_gazebo -- -j16 -l16
+[0.204s] Invoking command in '/home/latoff/ros2_rave/build/piper_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo
+[0.274s] -- Install configuration: ""
+[0.276s] -- Execute custom install script
+[0.277s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/launch/piper_no_gripper/piper_no_gripper_gazebo.launch.py
+[0.278s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/launch/piper_with_gripper/piper_gazebo.launch.py
+[0.278s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/config/ros2_controllers.yaml
+[0.279s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/config/ros2_no_gripper_controllers.yaml
+[0.279s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/scripts/joint8_ctrl.py
+[0.280s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/lib/piper_gazebo/joint8_ctrl.py
+[0.280s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/ament_index/resource_index/package_run_dependencies/piper_gazebo
+[0.281s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/ament_index/resource_index/parent_prefix_path/piper_gazebo
+[0.281s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/ament_prefix_path.sh
+[0.281s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/ament_prefix_path.dsv
+[0.282s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/path.sh
+[0.282s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/environment/path.dsv
+[0.282s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.bash
+[0.283s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.sh
+[0.283s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.zsh
+[0.284s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/local_setup.dsv
+[0.284s] -- Symlinking: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.dsv
+[0.286s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/ament_index/resource_index/packages/piper_gazebo
+[0.287s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/cmake/piper_gazeboConfig.cmake
+[0.287s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/cmake/piper_gazeboConfig-version.cmake
+[0.288s] -- Up-to-date symlink: /home/latoff/ros2_rave/install/piper_gazebo/share/piper_gazebo/package.xml
+[0.290s] Invoked command in '/home/latoff/ros2_rave/build/piper_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_gazebo

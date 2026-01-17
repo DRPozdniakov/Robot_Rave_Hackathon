@@ -1,0 +1,49 @@
+[0.496s] Invoking command in '/home/latoff/ros2_rave/build/agile_piper_bringup': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_bringup -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_bringup
+[0.794s] -- The C compiler identification is GNU 11.4.0
+[2.066s] -- The CXX compiler identification is GNU 11.4.0
+[3.137s] -- Detecting C compiler ABI info
+[3.380s] -- Detecting C compiler ABI info - done
+[3.395s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.395s] -- Detecting C compile features
+[3.395s] -- Detecting C compile features - done
+[3.406s] -- Detecting CXX compiler ABI info
+[3.657s] -- Detecting CXX compiler ABI info - done
+[3.672s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.672s] -- Detecting CXX compile features
+[3.673s] -- Detecting CXX compile features - done
+[3.679s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.781s] -- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+[3.852s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.879s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.980s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.981s] -- Added test 'lint_cmake' to check CMake code style
+[3.982s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.983s] -- Added test 'xmllint' to check XML markup files
+[3.985s] -- Configuring done (3.4s)
+[3.990s] -- Generating done (0.0s)
+[3.992s] -- Build files have been written to: /home/latoff/ros2_rave/build/agile_piper_bringup
+[3.996s] Invoked command in '/home/latoff/ros2_rave/build/agile_piper_bringup' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_bringup -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_bringup
+[3.998s] Invoking command in '/home/latoff/ros2_rave/build/agile_piper_bringup': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_bringup -- -j16 -l16
+[4.073s] Invoked command in '/home/latoff/ros2_rave/build/agile_piper_bringup' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_bringup -- -j16 -l16
+[4.075s] Invoking command in '/home/latoff/ros2_rave/build/agile_piper_bringup': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_bringup
+[4.140s] -- Install configuration: ""
+[4.140s] -- Execute custom install script
+[4.141s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/launch/.gitkeep
+[4.144s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/launch/piper_dance_sim.launch.py
+[4.146s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/config/.gitkeep
+[4.149s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/ament_index/resource_index/package_run_dependencies/agile_piper_bringup
+[4.152s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/ament_index/resource_index/parent_prefix_path/agile_piper_bringup
+[4.156s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/environment/ament_prefix_path.sh
+[4.158s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/environment/ament_prefix_path.dsv
+[4.160s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/environment/path.sh
+[4.163s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/environment/path.dsv
+[4.165s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/local_setup.bash
+[4.168s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/local_setup.sh
+[4.170s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/local_setup.zsh
+[4.173s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/local_setup.dsv
+[4.175s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.dsv
+[4.178s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/ament_index/resource_index/packages/agile_piper_bringup
+[4.181s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/cmake/agile_piper_bringupConfig.cmake
+[4.183s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/cmake/agile_piper_bringupConfig-version.cmake
+[4.186s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_bringup/share/agile_piper_bringup/package.xml
+[4.189s] Invoked command in '/home/latoff/ros2_rave/build/agile_piper_bringup' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/rave_dance:/home/latoff/ros2_rave/install/agile_piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/agile_piper_gazebo:/home/latoff/ros2_rave/install/agile_piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/latoff/ros2_rave/build/rave_dance:/home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages:${PYTHONPATH} /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_bringup

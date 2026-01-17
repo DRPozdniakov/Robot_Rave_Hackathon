@@ -1,0 +1,41 @@
+[0.437s] Invoking command in '/home/latoff/ros2_rave/build/piper_humble': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_humble -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_humble
+[0.710s] -- The C compiler identification is GNU 11.4.0
+[1.654s] -- The CXX compiler identification is GNU 11.4.0
+[2.313s] -- Detecting C compiler ABI info
+[2.537s] -- Detecting C compiler ABI info - done
+[2.552s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.552s] -- Detecting C compile features
+[2.553s] -- Detecting C compile features - done
+[2.567s] -- Detecting CXX compiler ABI info
+[2.806s] -- Detecting CXX compiler ABI info - done
+[2.821s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.822s] -- Detecting CXX compile features
+[2.822s] -- Detecting CXX compile features - done
+[2.836s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.969s] -- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+[3.089s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.262s] -- Configuring done (2.7s)
+[3.267s] -- Generating done (0.0s)
+[3.268s] -- Build files have been written to: /home/latoff/ros2_rave/build/piper_humble
+[3.273s] Invoked command in '/home/latoff/ros2_rave/build/piper_humble' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_humble -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_humble
+[3.275s] Invoking command in '/home/latoff/ros2_rave/build/piper_humble': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_humble -- -j16 -l16
+[3.361s] Invoked command in '/home/latoff/ros2_rave/build/piper_humble' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_humble -- -j16 -l16
+[3.440s] Invoking command in '/home/latoff/ros2_rave/build/piper_humble': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_humble
+[3.518s] -- Install configuration: ""
+[3.518s] -- Execute custom install script
+[3.519s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/ament_index/resource_index/package_run_dependencies/piper_humble
+[3.523s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/ament_index/resource_index/parent_prefix_path/piper_humble
+[3.527s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/environment/ament_prefix_path.sh
+[3.530s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/environment/ament_prefix_path.dsv
+[3.533s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/environment/path.sh
+[3.536s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/environment/path.dsv
+[3.539s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/local_setup.bash
+[3.542s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/local_setup.sh
+[3.545s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/local_setup.zsh
+[3.548s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/local_setup.dsv
+[3.550s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.dsv
+[3.553s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/ament_index/resource_index/packages/piper_humble
+[3.557s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/cmake/piper_humbleConfig.cmake
+[3.559s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/cmake/piper_humbleConfig-version.cmake
+[3.562s] -- Symlinking: /home/latoff/ros2_rave/install/piper_humble/share/piper_humble/package.xml
+[3.567s] Invoked command in '/home/latoff/ros2_rave/build/piper_humble' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_humble

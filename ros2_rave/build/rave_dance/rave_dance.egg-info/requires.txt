@@ -1,0 +1,5 @@
+setuptools
+pyyaml
+
+[test]
+pytest

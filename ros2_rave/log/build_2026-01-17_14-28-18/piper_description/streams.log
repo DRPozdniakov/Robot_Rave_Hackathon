@@ -1,0 +1,89 @@
+[0.034s] Invoking command in '/home/latoff/ros2_rave/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_description
+[0.463s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.464s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.464s]   CMake.
+[0.464s] 
+[0.464s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.464s]   to tell CMake that the project requires at least <min> but has been updated
+[0.465s]   to work with policies introduced by <max> or earlier.
+[0.465s] 
+[0.465s] 
+[0.465s] -- The C compiler identification is GNU 11.4.0
+[1.670s] -- The CXX compiler identification is GNU 11.4.0
+[2.745s] -- Detecting C compiler ABI info
+[2.954s] -- Detecting C compiler ABI info - done
+[2.968s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.969s] -- Detecting C compile features
+[2.969s] -- Detecting C compile features - done
+[2.980s] -- Detecting CXX compiler ABI info
+[3.199s] -- Detecting CXX compiler ABI info - done
+[3.215s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.216s] -- Detecting CXX compile features
+[3.216s] -- Detecting CXX compile features - done
+[3.224s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.334s] -- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+[3.459s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.459s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.576s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.582s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.594s] -- Added test 'lint_cmake' to check CMake code style
+[3.594s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.594s] -- Added test 'xmllint' to check XML markup files
+[3.595s] -- Configuring done (3.4s)
+[3.596s] -- Generating done (0.0s)
+[3.597s] -- Build files have been written to: /home/latoff/ros2_rave/build/piper_description
+[3.602s] Invoked command in '/home/latoff/ros2_rave/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_description
+[3.603s] Invoking command in '/home/latoff/ros2_rave/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_description -- -j16 -l16
+[3.691s] Invoked command in '/home/latoff/ros2_rave/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_description -- -j16 -l16
+[3.692s] Invoking command in '/home/latoff/ros2_rave/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_description
+[3.764s] -- Install configuration: ""
+[3.764s] -- Execute custom install script
+[3.766s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_no_gripper/display_no_gripper_urdf.launch.py
+[3.770s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_no_gripper/display_no_gripper_urdf_follow.launch.py
+[3.773s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_no_gripper/display_no_gripper_xacro.launch.py
+[3.776s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_with_gripper/display_urdf.launch.py
+[3.779s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_with_gripper/display_urdf_follow.launch.py
+[3.782s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_with_gripper/display_xacro.launch.py
+[3.786s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/launch/piper_with_teach/display_with_teach_urdf.launch.py
+[3.790s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/base_link.STL
+[3.794s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/gripper_base.STL
+[3.797s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link1.STL
+[3.800s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link2.STL
+[3.804s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link3.STL
+[3.807s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link4.STL
+[3.810s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link5.STL
+[3.813s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link6.STL
+[3.818s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link7.STL
+[3.822s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/link8.STL
+[3.825s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/teach_base.STL
+[3.828s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/teach_link7.STL
+[3.831s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/meshes/teach_link8.STL
+[3.835s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/rviz/piper_ctrl.rviz
+[3.838s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/rviz/piper_no_gripper.rviz
+[3.842s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_description.urdf
+[3.844s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_description.xacro
+[3.848s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_description_gazebo.xacro
+[3.851s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_description_old.urdf
+[3.854s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_description_with_teach.urdf
+[3.858s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_no_gripper_description.urdf
+[3.862s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_no_gripper_description.xacro
+[3.865s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_no_gripper_description_gazebo.xacro
+[3.868s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/urdf/piper_no_gripper_description_old.urdf
+[3.871s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/mujoco_model/piper_description.xml
+[3.873s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/mujoco_model/piper_no_gripper_description.xml
+[3.877s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/ament_index/resource_index/package_run_dependencies/piper_description
+[3.881s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/ament_index/resource_index/parent_prefix_path/piper_description
+[3.886s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/environment/ament_prefix_path.sh
+[3.889s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/environment/ament_prefix_path.dsv
+[3.893s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/environment/path.sh
+[3.896s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/environment/path.dsv
+[3.898s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/local_setup.bash
+[3.901s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/local_setup.sh
+[3.906s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/local_setup.zsh
+[3.910s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/local_setup.dsv
+[3.912s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/package.dsv
+[3.916s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/ament_index/resource_index/packages/piper_description
+[3.920s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/cmake/piper_descriptionConfig.cmake
+[3.923s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/cmake/piper_descriptionConfig-version.cmake
+[3.925s] -- Symlinking: /home/latoff/ros2_rave/install/piper_description/share/piper_description/package.xml
+[3.930s] Invoked command in '/home/latoff/ros2_rave/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_description

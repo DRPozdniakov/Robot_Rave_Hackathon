@@ -1,0 +1,60 @@
+# Tecktonik Glide Sweep - Smooth horizontal motion
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "glide_sweep"
+id: 4
+duration: 7.0
+description: "Smooth horizontal sweeping glides"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start center
+  - time: 0.0
+    positions: [0.0, 1.1, -0.7, 0.0, 0.0, 0.0]
+
+  # Glide right - slow elegant
+  - time: 0.9
+    positions: [1.0, 0.9, -0.5, 0.4, 0.2, 0.7]
+
+  - time: 1.4
+    positions: [1.5, 0.8, -0.4, 0.5, 0.3, 1.0]
+
+  # Hold
+  - time: 1.75
+    positions: [1.5, 0.8, -0.4, 0.5, 0.3, 1.0]
+
+  # Glide left - full sweep
+  - time: 2.6
+    positions: [0.0, 1.0, -0.6, 0.0, 0.0, 0.0]
+
+  - time: 3.5
+    positions: [-1.5, 0.8, -0.4, -0.5, -0.3, -1.0]
+
+  # Hold
+  - time: 3.9
+    positions: [-1.5, 0.8, -0.4, -0.5, -0.3, -1.0]
+
+  # Quick glide right
+  - time: 4.4
+    positions: [1.2, 0.9, -0.5, 0.4, 0.2, 0.8]
+
+  # Quick glide left
+  - time: 4.9
+    positions: [-1.2, 0.9, -0.5, -0.4, -0.2, -0.8]
+
+  # Quick glide right
+  - time: 5.4
+    positions: [1.2, 0.9, -0.5, 0.4, 0.2, 0.8]
+
+  # Center with flair
+  - time: 5.9
+    positions: [0.0, 0.7, -0.4, 0.0, 0.3, 0.0]
+
+  # Hold
+  - time: 6.3
+    positions: [0.0, 0.7, -0.4, 0.0, 0.3, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

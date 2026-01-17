@@ -1,0 +1,64 @@
+[0.039s] Invoking command in '/home/latoff/ros2_rave/build/agile_piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_description
+[0.472s] -- The C compiler identification is GNU 11.4.0
+[1.753s] -- The CXX compiler identification is GNU 11.4.0
+[2.847s] -- Detecting C compiler ABI info
+[3.055s] -- Detecting C compiler ABI info - done
+[3.069s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.070s] -- Detecting C compile features
+[3.070s] -- Detecting C compile features - done
+[3.080s] -- Detecting CXX compiler ABI info
+[3.301s] -- Detecting CXX compiler ABI info - done
+[3.318s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.319s] -- Detecting CXX compile features
+[3.319s] -- Detecting CXX compile features - done
+[3.327s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.469s] -- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+[3.529s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.556s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.665s] -- Added test 'lint_cmake' to check CMake code style
+[3.667s] -- Added test 'xmllint' to check XML markup files
+[3.670s] -- Configuring done (3.5s)
+[3.676s] -- Generating done (0.0s)
+[3.677s] -- Build files have been written to: /home/latoff/ros2_rave/build/agile_piper_description
+[3.682s] Invoked command in '/home/latoff/ros2_rave/build/agile_piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/agile_piper_description -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/agile_piper_description
+[3.683s] Invoking command in '/home/latoff/ros2_rave/build/agile_piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_description -- -j16 -l16
+[3.768s] Invoked command in '/home/latoff/ros2_rave/build/agile_piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/agile_piper_description -- -j16 -l16
+[3.770s] Invoking command in '/home/latoff/ros2_rave/build/agile_piper_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_description
+[3.845s] -- Install configuration: ""
+[3.846s] -- Execute custom install script
+[3.847s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/urdf/.gitkeep
+[3.850s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/urdf/piper_description.urdf
+[3.853s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/urdf/piper_gazebo.urdf.xacro
+[3.857s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/.gitkeep
+[3.860s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/base_link.STL
+[3.864s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/gripper_base.STL
+[3.867s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link1.STL
+[3.871s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link2.STL
+[3.874s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link3.STL
+[3.877s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link4.STL
+[3.880s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link5.STL
+[3.882s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link6.STL
+[3.885s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link7.STL
+[3.888s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/link8.STL
+[3.891s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/teach_base.STL
+[3.896s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/teach_link7.STL
+[3.899s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/meshes/teach_link8.STL
+[3.903s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/rviz/.gitkeep
+[3.906s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/config/.gitkeep
+[3.909s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/launch/.gitkeep
+[3.915s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/ament_index/resource_index/package_run_dependencies/agile_piper_description
+[3.919s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/ament_index/resource_index/parent_prefix_path/agile_piper_description
+[3.922s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/ament_prefix_path.sh
+[3.925s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/ament_prefix_path.dsv
+[3.928s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/path.sh
+[3.931s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/environment/path.dsv
+[3.934s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.bash
+[3.937s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.sh
+[3.963s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.zsh
+[3.963s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/local_setup.dsv
+[3.963s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.dsv
+[3.963s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/ament_index/resource_index/packages/agile_piper_description
+[3.964s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/cmake/agile_piper_descriptionConfig.cmake
+[3.964s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/cmake/agile_piper_descriptionConfig-version.cmake
+[3.964s] -- Symlinking: /home/latoff/ros2_rave/install/agile_piper_description/share/agile_piper_description/package.xml
+[3.967s] Invoked command in '/home/latoff/ros2_rave/build/agile_piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/agile_piper_description

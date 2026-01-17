@@ -1,0 +1,9 @@
+source;share/rave_dance/hook/pythonpath.ps1
+source;share/rave_dance/hook/pythonpath.dsv
+source;share/rave_dance/hook/pythonpath.sh
+source;share/rave_dance/hook/ament_prefix_path.ps1
+source;share/rave_dance/hook/ament_prefix_path.dsv
+source;share/rave_dance/hook/ament_prefix_path.sh
+source;../../build/rave_dance/share/rave_dance/hook/pythonpath_develop.ps1
+source;../../build/rave_dance/share/rave_dance/hook/pythonpath_develop.dsv
+source;../../build/rave_dance/share/rave_dance/hook/pythonpath_develop.sh

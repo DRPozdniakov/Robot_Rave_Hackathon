@@ -1,0 +1,140 @@
+================================================================================
+                    PIPER ROBOT DANCE SYSTEM - LAUNCH GUIDE
+================================================================================
+
+PREREQUISITES:
+- ROS2 Humble installed
+- Workspace built: cd /home/latoff/ros2_rave && colcon build --symlink-install
+
+================================================================================
+STEP 1: START GAZEBO SIMULATION (Terminal 1)
+================================================================================
+
+source /opt/ros/humble/setup.bash
+source /home/latoff/ros2_rave/install/setup.bash
+ros2 launch piper_gazebo piper_no_gripper_gazebo.launch.py
+
+Wait for these messages before proceeding:
+  - "Successfully loaded controller joint_state_broadcaster"
+  - "Successfully loaded controller arm_controller"
+
+================================================================================
+STEP 2: START DANCE SYSTEM (Terminal 2)
+================================================================================
+
+source /opt/ros/humble/setup.bash
+source /home/latoff/ros2_rave/install/setup.bash
+ros2 launch rave_dance dance.launch.py controller_name:=/arm_controller
+
+Wait for:
+  - "Dance Selector Node initialized"
+  - "Motion Executor initialized"
+
+================================================================================
+STEP 3: SEND DANCE COMMANDS (Terminal 3)
+================================================================================
+
+source /home/latoff/ros2_rave/install/setup.bash
+
+# Send a dance command (replace N with dance ID):
+ros2 topic pub --once /dance_command std_msgs/msg/Int32 "{data: N}"
+
+================================================================================
+AVAILABLE DANCES
+================================================================================
+
+  ID  |  Name    |  Description
+------+----------+----------------------------------
+   0  |  Wave    |  Friendly wave gesture
+   1  |  Nod     |  Nodding motion
+   2  |  Circle  |  Circular arm movement
+   4  |  Shake   |  Side-to-side shake
+   5  |  Bow     |  Polite bow gesture
+   8  |  Pulse   |  Rhythmic pulsing motion
+   9  |  Sweep   |  Sweeping arm motion
+  10  |  Twist   |  Twisting motion
+  12  |  Robot   |  Classic robot dance
+  19  |  Finale  |  Grand finale combination
+
+================================================================================
+EXAMPLE COMMANDS
+================================================================================
+
+# Wave dance
+ros2 topic pub --once /dance_command std_msgs/msg/Int32 "{data: 0}"
+
+# Bow dance
+ros2 topic pub --once /dance_command std_msgs/msg/Int32 "{data: 5}"
+
+# Finale (most dramatic)
+ros2 topic pub --once /dance_command std_msgs/msg/Int32 "{data: 19}"
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+1. Robot not visible in Gazebo:
+   - Check if Gazebo window needs zoom out (scroll wheel)
+   - Reset view: Camera -> Move to Pose -> Home
+
+2. "Trajectory action server not available":
+   - Make sure to use: controller_name:=/arm_controller
+   - Check controllers: ros2 control list_controllers
+
+3. Gazebo crashes:
+   - Restart from Step 1
+   - Check for error messages in terminal
+
+4. Dance not executing:
+   - Verify dance system is running (Step 2)
+   - Check /dance_status topic: ros2 topic echo /dance_status
+
+================================================================================
+USEFUL COMMANDS
+================================================================================
+
+# List all nodes
+ros2 node list
+
+# Check joint states
+ros2 topic echo /joint_states --once
+
+# List controllers
+ros2 control list_controllers
+
+# Check dance status
+ros2 topic echo /dance_status
+
+# List available actions
+ros2 action list
+
+================================================================================
+STEP 4 (OPTIONAL): START WEBSOCKET BRIDGE (Terminal 4)
+================================================================================
+
+source /opt/ros/humble/setup.bash
+source /home/latoff/ros2_rave/install/setup.bash
+ros2 run rave_dance ws_bridge
+
+Bridge listens on: ws://0.0.0.0:8765
+External access:   ws://192.168.5.10:8765  (via ethernet)
+
+WebSocket API Commands:
+  {"action": "dance", "program_id": 5}     - Trigger dance
+  {"action": "get_status"}                  - Get robot status
+  {"action": "get_programs"}                - List available dances
+  {"action": "stop"}                        - Emergency stop
+
+Test with:
+  echo '{"action": "dance", "program_id": 0}' | websocat ws://localhost:8765
+
+================================================================================
+FILE LOCATIONS
+================================================================================
+
+Workspace:        /home/latoff/ros2_rave
+Dance motions:    /home/latoff/ros2_rave/src/rave_dance/motions/
+Dance config:     /home/latoff/ros2_rave/src/rave_dance/config/dance_params.yaml
+Robot URDF:       /home/latoff/ros2_rave/src/piper_ros/src/piper_description/urdf/
+
+================================================================================

@@ -1,0 +1,61 @@
+[0.098s] Invoking command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_no_gripper_moveit
+[0.399s] -- The C compiler identification is GNU 11.4.0
+[1.344s] -- The CXX compiler identification is GNU 11.4.0
+[2.048s] -- Detecting C compiler ABI info
+[2.366s] -- Detecting C compiler ABI info - done
+[2.381s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.382s] -- Detecting C compile features
+[2.382s] -- Detecting C compile features - done
+[2.393s] -- Detecting CXX compiler ABI info
+[2.646s] -- Detecting CXX compiler ABI info - done
+[2.662s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.662s] -- Detecting CXX compile features
+[2.662s] -- Detecting CXX compile features - done
+[2.670s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.793s] -- Found Python3: /home/latoff/miniconda3/bin/python3 (found version "3.13.11") found components: Interpreter
+[2.873s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.041s] -- Configuring done (2.9s)
+[3.047s] -- Generating done (0.0s)
+[3.050s] -- Build files have been written to: /home/latoff/ros2_rave/build/piper_no_gripper_moveit
+[3.057s] Invoked command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake /home/latoff/ros2_rave/src/piper_ros/src/piper_moveit/piper_no_gripper_moveit -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/latoff/ros2_rave/install/piper_no_gripper_moveit
+[3.060s] Invoking command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_no_gripper_moveit -- -j16 -l16
+[3.159s] Invoked command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --build /home/latoff/ros2_rave/build/piper_no_gripper_moveit -- -j16 -l16
+[3.161s] Invoking command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_no_gripper_moveit
+[3.243s] -- Install configuration: ""
+[3.243s] -- Execute custom install script
+[3.244s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/ament_index/resource_index/package_run_dependencies/piper_no_gripper_moveit
+[3.248s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/ament_index/resource_index/parent_prefix_path/piper_no_gripper_moveit
+[3.252s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/environment/ament_prefix_path.sh
+[3.256s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/environment/ament_prefix_path.dsv
+[3.260s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/environment/path.sh
+[3.263s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/environment/path.dsv
+[3.266s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/local_setup.bash
+[3.270s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/local_setup.sh
+[3.276s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/local_setup.zsh
+[3.280s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/local_setup.dsv
+[3.285s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.dsv
+[3.291s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/ament_index/resource_index/packages/piper_no_gripper_moveit
+[3.296s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/cmake/piper_no_gripper_moveitConfig.cmake
+[3.299s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/cmake/piper_no_gripper_moveitConfig-version.cmake
+[3.302s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/package.xml
+[3.307s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/demo.launch.py
+[3.313s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/move_group.launch.py
+[3.316s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/moveit_rviz.launch.py
+[3.319s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/piper_moveit.launch.py
+[3.323s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/rsp.launch.py
+[3.327s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/setup_assistant.launch.py
+[3.333s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/spawn_controllers.launch.py
+[3.337s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/static_virtual_joint_tfs.launch.py
+[3.342s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/launch/warehouse_db.launch.py
+[3.347s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/initial_positions.yaml
+[3.351s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/joint_limits.yaml
+[3.356s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/kinematics.yaml
+[3.360s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/moveit.rviz
+[3.365s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/moveit_controllers.yaml
+[3.372s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/pilz_cartesian_limits.yaml
+[3.376s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/piper.ros2_control.xacro
+[3.380s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/piper.srdf
+[3.385s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/piper.urdf.xacro
+[3.390s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/config/ros2_controllers.yaml
+[3.397s] -- Symlinking: /home/latoff/ros2_rave/install/piper_no_gripper_moveit/share/piper_no_gripper_moveit/.setup_assistant
+[3.404s] Invoked command in '/home/latoff/ros2_rave/build/piper_no_gripper_moveit' returned '0': AMENT_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/latoff/ros2_rave/install/piper_description:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /home/latoff/.local/bin/cmake --install /home/latoff/ros2_rave/build/piper_no_gripper_moveit

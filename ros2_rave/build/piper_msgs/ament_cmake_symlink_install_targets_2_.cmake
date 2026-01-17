@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/latoff/ros2_rave/build/piper_msgs/rosidl_generator_py/piper_msgs/piper_msgs_s__rosidl_typesupport_c.cpython-313-x86_64-linux-gnu.so" "TARGETS" "piper_msgs__rosidl_typesupport_c__pyext" "DESTINATION" "lib/python3.13/site-packages/piper_msgs")

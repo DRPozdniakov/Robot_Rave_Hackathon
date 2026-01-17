@@ -1,0 +1,50 @@
+# Tecktonik Intro Rise - Dramatic opening
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "intro_rise"
+id: 0
+duration: 7.0
+description: "Dramatic rise from low to high pose"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Beat 1-2: Start low, coiled
+  - time: 0.0
+    positions: [0.0, 2.5, -2.8, 0.0, 0.0, 0.0]
+
+  # Beat 3-4: Begin rising
+  - time: 0.9
+    positions: [0.0, 2.2, -2.4, 0.0, 0.0, 0.0]
+
+  # Beat 5-6: Continue rise with twist
+  - time: 1.75
+    positions: [0.3, 1.8, -1.8, 0.2, 0.1, 0.3]
+
+  # Beat 7-8: Rising faster
+  - time: 2.6
+    positions: [-0.3, 1.4, -1.2, -0.2, -0.1, -0.3]
+
+  # Beat 9-10: Approaching peak
+  - time: 3.5
+    positions: [0.0, 1.0, -0.8, 0.0, 0.0, 0.0]
+
+  # Beat 11-12: PEAK - full extension
+  - time: 4.4
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  # Beat 13: Hold peak
+  - time: 4.8
+    positions: [0.0, 0.5, -0.2, 0.0, 0.3, 0.0]
+
+  # Beat 14: Flourish right
+  - time: 5.25
+    positions: [0.5, 0.6, -0.3, 0.3, 0.2, 0.5]
+
+  # Beat 15: Flourish left
+  - time: 5.7
+    positions: [-0.5, 0.6, -0.3, -0.3, -0.2, -0.5]
+
+  # Beat 16: Return ready
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

@@ -1,0 +1,109 @@
+# Tecktonik Robot - Mechanical staccato moves
+# 16 beats @ ~137 BPM = 7 seconds
+
+name: "robot"
+id: 10
+duration: 7.0
+description: "Mechanical robotic staccato movements"
+
+joint_names: [joint1, joint2, joint3, joint4, joint5, joint6]
+
+waypoints:
+  # Start mechanical pose
+  - time: 0.0
+    positions: [0.0, 1.2, -1.0, 0.0, 0.0, 0.0]
+
+  # Robot move 1: Rotate base, stop
+  - time: 0.35
+    positions: [0.7, 1.2, -1.0, 0.0, 0.0, 0.0]
+
+  - time: 0.55
+    positions: [0.7, 1.2, -1.0, 0.0, 0.0, 0.0]
+
+  # Robot move 2: Extend arm, stop
+  - time: 0.75
+    positions: [0.7, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  - time: 0.95
+    positions: [0.7, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  # Robot move 3: Rotate wrist, stop
+  - time: 1.15
+    positions: [0.7, 0.8, -0.5, 0.4, 0.0, 0.8]
+
+  - time: 1.35
+    positions: [0.7, 0.8, -0.5, 0.4, 0.0, 0.8]
+
+  # Robot move 4: Retract
+  - time: 1.55
+    positions: [0.7, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 1.75
+    positions: [0.7, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  # Robot move 5: Rotate to left
+  - time: 1.95
+    positions: [-0.7, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  - time: 2.15
+    positions: [-0.7, 1.4, -1.2, 0.0, 0.0, 0.0]
+
+  # Robot move 6: Extend
+  - time: 2.35
+    positions: [-0.7, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  - time: 2.55
+    positions: [-0.7, 0.8, -0.5, 0.0, 0.0, 0.0]
+
+  # Robot move 7: Wrist
+  - time: 2.75
+    positions: [-0.7, 0.8, -0.5, -0.4, 0.0, -0.8]
+
+  - time: 2.95
+    positions: [-0.7, 0.8, -0.5, -0.4, 0.0, -0.8]
+
+  # Faster robot sequence
+  - time: 3.15
+    positions: [0.0, 1.0, -0.7, 0.0, 0.0, 0.0]
+
+  - time: 3.4
+    positions: [0.5, 0.7, -0.4, 0.3, 0.2, 0.5]
+
+  - time: 3.6
+    positions: [0.5, 0.7, -0.4, 0.3, 0.2, 0.5]
+
+  - time: 3.8
+    positions: [-0.5, 0.7, -0.4, -0.3, -0.2, -0.5]
+
+  - time: 4.0
+    positions: [-0.5, 0.7, -0.4, -0.3, -0.2, -0.5]
+
+  - time: 4.2
+    positions: [0.0, 0.5, -0.2, 0.0, 0.0, 0.0]
+
+  - time: 4.4
+    positions: [0.0, 0.5, -0.2, 0.0, 0.0, 0.0]
+
+  # Robot dance
+  - time: 4.6
+    positions: [0.4, 0.8, -0.5, 0.2, 0.0, 0.4]
+
+  - time: 4.85
+    positions: [-0.4, 0.8, -0.5, -0.2, 0.0, -0.4]
+
+  - time: 5.1
+    positions: [0.4, 0.8, -0.5, 0.2, 0.0, 0.4]
+
+  - time: 5.35
+    positions: [-0.4, 0.8, -0.5, -0.2, 0.0, -0.4]
+
+  # Final pose
+  - time: 5.6
+    positions: [0.0, 0.6, -0.3, 0.0, 0.3, 0.0]
+
+  - time: 6.2
+    positions: [0.0, 0.6, -0.3, 0.0, 0.3, 0.0]
+
+  # Return
+  - time: 7.0
+    positions: [0.0, 1.57, -1.57, 0.0, 0.0, 0.0]

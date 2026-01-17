@@ -1,0 +1,36 @@
+# Dance System Configuration for Piper Robot
+
+dance_selector_node:
+  ros__parameters:
+    # Motions directory (auto-detected from package share)
+    motions_dir: ""
+
+motion_executor:
+  ros__parameters:
+    # Controller settings
+    controller_name: "/joint_trajectory_controller"
+    velocity_scaling: 1.0
+
+    # Joint configuration (Piper 6-DOF)
+    joint_names:
+      - "joint1"
+      - "joint2"
+      - "joint3"
+      - "joint4"
+      - "joint5"
+      - "joint6"
+
+    # Joint states topic
+    # Use "/joint_states" for simulation
+    # Use "/joint_states_single" for real Piper robot
+    joint_states_topic: "/joint_states"
+
+    # Safety settings
+    enable_safety_checks: true
+    clamp_to_limits: true
+
+# Real robot configuration example:
+# motion_executor:
+#   ros__parameters:
+#     joint_states_topic: "/joint_states_single"
+#     velocity_scaling: 0.5  # Start slow for safety

@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing rave_dance.egg-info/PKG-INFO
+writing dependency_links to rave_dance.egg-info/dependency_links.txt
+writing entry points to rave_dance.egg-info/entry_points.txt
+writing requirements to rave_dance.egg-info/requires.txt
+writing top-level names to rave_dance.egg-info/top_level.txt
+reading manifest file 'rave_dance.egg-info/SOURCES.txt'
+writing manifest file 'rave_dance.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/latoff/ros2_rave/install/rave_dance/lib/python3.10/site-packages/rave-dance.egg-link (link to .)
+Installing dance_api_server script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+Installing dance_cli script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+Installing dance_selector_node script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+Installing motion_executor script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+Installing ws_bridge script to /home/latoff/ros2_rave/install/rave_dance/lib/rave_dance
+
+Installed /home/latoff/ros2_rave/build/rave_dance
+running symlink_data
